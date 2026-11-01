@@ -8,7 +8,7 @@ body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 "Nu
 a{color:var(--link)}
 .wrap{max-width:62rem;margin:0 auto;padding:0 1rem}
 header.top{padding:1rem 0}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:.6rem;font-weight:700;color:var(--text);text-decoration:none}
 .brand img{width:36px;height:36px;border-radius:9px}
 nav a{margin-left:1rem;color:var(--muted);text-decoration:none;font-weight:600}
