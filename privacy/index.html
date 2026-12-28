@@ -11,7 +11,7 @@
 <header class="top"><div class="wrap"><a class="brand" href="../"><img src="../assets/icon-192.png" alt="" width="36" height="36">Globefolio</a></div></header>
 <main><div class="doc" style="margin:0 auto">
 <h1>Zásady ochrany soukromí</h1>
-<p class="note">Platí pro mobilní aplikaci Globefolio (Android a iOS) a pro tento web. Poslední úprava: 2026-10-05.</p>
+<p class="note">Platí pro mobilní aplikaci Globefolio (Android a iOS) a pro tento web. Poslední úprava: 2026-12-28.</p>
 
 <h2>Správce osobních údajů</h2>
 <p><strong>Ludvík Peikert</strong> (fyzická osoba; Globefolio není provozováno prostřednictvím firmy)<br>
@@ -21,80 +21,57 @@ E-mail: <a href="mailto:travelos.privacy@gmail.com">travelos.privacy@gmail.com</
 
 <h2>Stručně</h2>
 <ul>
-<li>Aplikace funguje celá <strong>bez účtu</strong>. Bez účtu jsou tvoje data uložena v telefonu a nejsou ukládána na serveru.</li>
-<li><strong>S účtem</strong> se data zálohují na server (služba Supabase) a lze je sdílet mezi zařízeními a s lidmi, které na cestu pozveš.</li>
-<li>Aplikace v současné verzi neobsahuje reklamní ani sledovací službu třetí strany. Vlastní záznamy o používání a chybách zůstávají v telefonu a odešlou se jen v hlášení problému, které sám sestavíš a odešleš. Knihovna Google ML Kit pro rozpoznání textu může Googlu odesílat technické údaje pro diagnostiku (viz „Analytika a diagnostika").</li>
-<li>Účet a data na serveru můžeš smazat v aplikaci.</li>
+<li>Aplikace <strong>nemá registraci</strong>. Nechce po tobě e-mail, heslo ani jméno. Tvoje data jsou uložená v telefonu.</li>
+<li>Na server (služba Supabase) jde jen <strong>cesta, kterou se rozhodneš sdílet</strong>, nebo ke které se sám(sama) přes odkaz připojíš.</li>
+<li>Fotografie ke vzpomínkám aplikace nikam nenahrává ani nezálohuje.</li>
+<li>Aplikace neobsahuje reklamní ani sledovací službu třetí strany. Vlastní záznamy o používání a chybách zůstávají v telefonu a odešlou se jen v hlášení problému, které sám sestavíš a odešleš. Knihovna Google ML Kit pro rozpoznání textu může Googlu odesílat technické údaje pro diagnostiku (viz „Analytika a diagnostika").</li>
+<li>Údaje na serveru můžeš smazat v aplikaci.</li>
 </ul>
 
 <h2>Co se ukládá v tvém zařízení</h2>
 <ul>
 <li>navštívené, plánované a vysněné destinace, města a letiště, cesty a jejich itineráře, lety, checklisty, výdaje, vzpomínky (poznámka, hodnocení, datum) a jejich fotografie,</li>
-<li>ubytování a rezervace, které si do cesty přidáš nebo naimportuješ z potvrzení (tyto údaje se na server <strong>neodesílají</strong>),</li>
+<li>ubytování a rezervace, které si do cesty přidáš nebo naimportuješ z potvrzení,</li>
 <li>nastavení: jazyk, vzhled, jednotky vzdálenosti, cílová měna,</li>
 <li>stažená tabulka kurzů měn (mezipaměť),</li>
 <li>lokální záznam o používání a chybách (viz „Analytika a diagnostika").</li>
 </ul>
 <p>Fotografie a soubory se čtou, když je vybereš přes systémový výběr. Zálohu dat do souboru (Nastavení → Data) vytváříš a ukládáš nebo posíláš sám; soubor neobsahuje fotografie.</p>
 
-<h2>Účet</h2>
-<p>Účet je volitelný. Při registraci a přihlášení se zpracovává <strong>e-mailová adresa a heslo</strong>; přihlášení zajišťuje služba Supabase Authentication. Do zařízení se ukládá přihlašovací relace (token), aby ses nemusel(a) přihlašovat při každém spuštění.</p>
-<p>K účtu se ukládá i profil: zobrazované jméno (pokud ho zadáš), preferovaný jazyk, časové pásmo domova a jednotky vzdálenosti.</p>
-
-<h2>Co se po přihlášení ukládá na server</h2>
-<p>Po přihlášení se zařízení zrcadlí na server (Supabase: databáze PostgreSQL s pravidly přístupu na úrovni řádků a úložiště souborů). Synchronizují se:</p>
+<h2>Kdy se něco odesílá na server</h2>
+<p>Dokud nic nesdílíš a k ničemu se nepřipojíš, na serveru o tobě žádný záznam cest ani identita nevzniká. (Vyhledání letenek a kurzů měn je popsané v části „Externí služby".)</p>
+<p>Když poprvé nějakou cestu sdílíš nebo potvrdíš připojení k cizí, aplikace na pozadí vytvoří <strong>anonymní identitu</strong> (náhodné číslo bez e-mailu a hesla). Je uložená jen v telefonu: po ztrátě telefonu nebo odinstalaci ji nejde obnovit.</p>
+<p>Na server se pak ukládá:</p>
 <ul>
-<li>profil (viz výše),</li>
-<li>cesty (název, termín, poznámka, seznam destinací) a jejich itineráře,</li>
-<li>navštívené, plánované a vysněné destinace a ty, které jsi odebral(a),</li>
-<li>města a letiště ve tvých seznamech a ta, která jsi odebral(a),</li>
-<li>lety (letiště, datum, vzdálenost),</li>
-<li>položky checklistu a jejich stav,</li>
-<li>výdaje (název, poznámka, částka, měna),</li>
-<li>vzpomínky (poznámka, hodnocení, datum, vazba na cestu nebo destinaci) a jejich fotografie,</li>
-<li>členství ve sdílených cestách, pozvánky a odkazy ke sdílení (viz níže).</li>
+<li>anonymní identifikátor a přezdívka, kterou si zvolíš pro každou sdílenou cestu,</li>
+<li>obsah sdílené cesty: název, termín, poznámka, destinace a itinerář (včetně zastávek a letů v plánu),</li>
+<li>členství ve sdílených cestách a jejich role, odkazy ke sdílení (z odkazu jen jeho otisk) a čas, kdy se tvoje aplikace naposledy ozvala,</li>
+<li>po ukončení sdílení záznam, že cesta už sdílená není, aby si aplikace ostatních mohla nechat kopii; smaže se, jakmile si ho vyzvednou.</li>
 </ul>
-<p>Na server se <strong>neodesílají</strong>: ubytování a importované rezervace, nastavení vzhledu a cílové měny, kurzy měn a lokální záznam o používání a chybách.</p>
-<p>Synchronizace je záloha: zařízení je zdrojem pravdy, server slouží k záloze a ke sdílení. Při prvním přihlášení se data ze zařízení a ze serveru sloučí, abys o svá data nepřišel(a).</p>
-
-<h2>Fotografie ke vzpomínkám</h2>
-<p>Fotografie ke vzpomínce přidáváš sám(sama). V zařízení zůstávají v úložišti aplikace. Pokud jsi přihlášen(a), nahrají se do soukromého úložiště (bucket <code>memories</code>), které <strong>není veřejné</strong>: soubory jsou ve složce označené identifikátorem tvého účtu a číst je smí jen tento účet. Fotografie se nesdílejí s členy sdílených cest. Při smazání účtu se tvoje složka v úložišti smaže (viz níže).</p>
+<p>Na server se <strong>neodesílají</strong>: tvoje ostatní cesty, mapa a seznamy, zapsané lety, výdaje, checklisty, vzpomínky, fotografie, ubytování ani rezervace.</p>
 
 <h2>Sdílené cesty</h2>
-<p>Cestu můžeš sdílet s dalšími lidmi (jako editora nebo čtenáře). Co to znamená:</p>
 <ul>
-<li><strong>Data záměrně sdílené cesty jsou dostupná všem jejím členům:</strong> název, termín, poznámka, seznam destinací a itinerář (včetně letů a zastávek v něm). Editor je může měnit.</li>
-<li>Osobní věci zůstávají osobní: každý člen má vlastní stav checklistu, vlastní zapsané lety, města, výdaje, vzpomínky a fotografie – ty se mezi členy nesdílejí.</li>
-<li><strong>Pozvánka</strong> se vytváří na e-mailovou adresu, kterou zadá vlastník cesty. Adresu vidí jen vlastník a adresát; ostatní členové cesty e-maily ostatních nevidí (seznam členů je anonymní). Pozvaný uvidí u čekající pozvánky název a termín cesty.</li>
-<li><strong>Odkaz ke sdílení</strong> (<code>travelos://share/…</code>) funguje jako klíč: kdo ho má, je přihlášen(a) a připojení potvrdí, připojí se k cestě. Posílej ho jen lidem, kterým věříš. Odkaz lze zrušit; zrušení zavře odkaz, ale <strong>neodebere členy, kteří se už připojili</strong> – ty může vlastník odebrat zvlášť. Člen může cestu opustit.</li>
-</ul>
-
-<h2>Osoby pozvané do sdílené cesty</h2>
-<p>Pokud uživatel Globefolio zadal do pozvánky tvou e-mailovou adresu, platí pro ni toto:</p>
-<ul>
-<li><strong>Zdroj:</strong> adresu zadal uživatel, který tě na sdílenou cestu zve (vlastník cesty).</li>
-<li><strong>Údaje:</strong> e-mailová adresa, role nabízená v cestě (editor, čtenář) a odkaz na danou cestu.</li>
-<li><strong>Účel a základ:</strong> umožnit uživateli pozvat osobu do konkrétní sdílené cesty; oprávněný zájem uživatele a správce na vytvoření a doručení pozvánky (čl. 6 odst. 1 písm. f GDPR). Adresu nepoužíváme k marketingu ani k jiným nesouvisejícím účelům.</li>
-<li><strong>Příjemci:</strong> vlastník cesty, který adresu zadal, a poskytovatel infrastruktury Supabase jako zpracovatel.</li>
-<li><strong>Doba uchování:</strong> po dobu, kdy je pozvánka potřebná k uvedenému účelu; pozvánky se mažou mimo jiné při smazání účtu podle postupu níže.</li>
-<li><strong>Práva:</strong> přístup, oprava, výmaz, omezení zpracování, námitka proti zpracování a stížnost u dozorového úřadu (viz „Tvoje práva"). Žádost posílej z uvedené e-mailové adresy.</li>
+<li><strong>Vše, co na sdílené cestě je z výše uvedeného, vidí všichni její členové</strong> spolu s přezdívkami. Editor může cestu měnit. Do poznámky a přezdívky proto nepiš nic, co ostatní nemají vidět.</li>
+<li><strong>Odkaz ke sdílení</strong> funguje jako klíč: kdo ho má a připojení potvrdí, připojí se k cestě. Posílej ho jen lidem, kterým věříš. Zrušení odkazu <strong>neodebere členy, kteří se už připojili</strong> – ty může vlastník odebrat zvlášť.</li>
+<li>Odkaz vede na stránku tohoto webu, která otevře aplikaci. Část odkazu za znakem <code>#</code> prohlížeč na web neodesílá.</li>
+<li>Když vlastník sdílení ukončí nebo cestu smaže, ze serveru zmizí a členům zůstane v telefonu <strong>vlastní kopie</strong>. Odebranému členovi cesta z telefonu zmizí, jakmile se jeho aplikace připojí k internetu. Vymazání z cizích telefonů nad rámec toho zaručit nemůžeme (například snímky obrazovky).</li>
 </ul>
 
 <h2>Analytika a diagnostika</h2>
 <ul>
 <li>Aplikace v současné verzi neobsahuje reklamní ani sledovací službu třetí strany a lokální záznam o používání <strong>sama neodesílá</strong>. Výjimkou jsou technické údaje knihovny Google ML Kit popsané v části „Externí služby".</li>
 <li>V zařízení se vede omezený lokální záznam: až 200 posledních událostí z uzavřeného seznamu (například otevření aplikace, vytvoření cesty, přidání letu, otevření partnerského odkazu; u partnerského odkazu je uveden identifikátor partnera, nikoli adresa) a až 20 posledních chyb (čas, text chyby a první řádek zásobníku volání). Záznam zůstává v zařízení; v Profilu ho můžeš zobrazit a smazat.</li>
-<li><strong>Hlášení problému</strong> (Nastavení → Nahlásit problém) sestavuješ sám(sama): celý text vidíš před odesláním a odešle se přes systémové sdílení, aplikací a příjemcem, které si vybereš. Kategorie a tvůj popis jsou součástí vždy; <strong>technické údaje jsou ve výchozím stavu vypnuté</strong> a přidají se jen po zapnutí přepínače. Pak obsahují: verzi a číslo buildu aplikace, platformu a verzi systému, jazyk, jednotku vzdálenosti, zda jsi přihlášen(a) a zda probíhá synchronizace (ano/ne – bez e-mailu a identifikátoru), počet zaznamenaných událostí a posledních až 20 chyb. Aplikace se z textu chyb pokouší odstranit e-mailové adresy, odkazy, identifikátory, tokeny, cesty k souborům a názvy a poznámky tvých cest; odstranění je automatické a nelze ho zaručit, proto si text před odesláním přečti.</li>
+<li><strong>Hlášení problému</strong> (Nastavení → Nahlásit problém) sestavuješ sám(sama): celý text vidíš před odesláním a odešle se přes systémové sdílení, aplikací a příjemcem, které si vybereš. Kategorie a tvůj popis jsou součástí vždy; <strong>technické údaje jsou ve výchozím stavu vypnuté</strong> a přidají se jen po zapnutí přepínače. Pak obsahují: verzi a číslo buildu aplikace, platformu a verzi systému, jazyk, jednotku vzdálenosti, zda probíhá synchronizace (ano/ne – bez identifikátoru), počet zaznamenaných událostí a posledních až 20 chyb. Aplikace se z textu chyb pokouší odstranit e-mailové adresy, odkazy, identifikátory, tokeny, cesty k souborům a názvy a poznámky tvých cest; odstranění je automatické a nelze ho zaručit, proto si text před odesláním přečti.</li>
 </ul>
 
 <h2>Technické údaje na straně serveru</h2>
-<p>Serverová funkce pro vyhledání levných letenek má omezení počtu volání. Počítadlo se vede pod identifikátorem přihlášeného účtu, a pokud nejsi přihlášen(a), pod kontrolním součtem (hash) IP adresy; podle současné implementace se záznamy počítadla starší než dva dny odstraňují. Funkce nezapisuje trasy ani dotazy do databáze. Jako u každého síťového spojení může IP adresu a technické údaje požadavku zpracovávat provozovatel infrastruktury (Supabase) podle svých zásad; tyto záznamy nejsou pod kontrolou aplikace.</p>
+<p>Serverová funkce pro vyhledání levných letenek má omezení počtu volání. Počítadlo se vede pod kontrolním součtem (hash) IP adresy; podle současné implementace se záznamy počítadla starší než dva dny odstraňují. Funkce nezapisuje trasy ani dotazy do databáze. Jako u každého síťového spojení může IP adresu a technické údaje požadavku zpracovávat provozovatel infrastruktury (Supabase) podle svých zásad; tyto záznamy nejsou pod kontrolou aplikace.</p>
 
 <h2>Externí služby</h2>
-<p>V současné verzi aplikace používá tyto služby. Žádné z nich, kromě Supabase po tvém přihlášení, aplikace nepředává tvoje jméno, e-mail, účet, fotografie ani obsah tvých cest; předává se jen to, co je u služby uvedeno. Výjimkou je e-mailová adresa při odesílání autentizačních e-mailů, kterou Supabase předává Googlu (viz níže).</p>
+<p>V současné verzi aplikace používá tyto služby. Žádné z nich, kromě Supabase u sdílených cest, aplikace nepředává obsah tvých cest; předává se jen to, co je u služby uvedeno.</p>
 <ul>
-<li><strong>Supabase</strong> (<a href="https://supabase.com/privacy">zásady</a>) – backend aplikace: účet, databáze, úložiště souborů, serverové funkce a upozornění na změnu otevřené sdílené cesty. Zpracovává údaje popsané výše, pokud se přihlásíš. Bez přihlášení aplikace Supabase využívá k vyhledání letenek.</li>
-<li><strong>Google (Gmail SMTP)</strong> (<a href="https://policies.google.com/privacy">zásady</a>) – doručení transakčních autentizačních e-mailů. Tyto e-maily (potvrzení registrace a reset hesla) vytváří Supabase Auth a odesílá je přes SMTP server Gmailu (<code>smtp.gmail.com</code>) z e-mailové adresy projektu. Při odeslání je zpracovávána zejména e-mailová adresa příjemce a text příslušné zprávy včetně jednorázového odkazu, případně technické údaje zprávy. Služba se používá výhradně k doručení těchto dvou typů e-mailů.</li>
+<li><strong>Supabase</strong> (<a href="https://supabase.com/privacy">zásady</a>) – backend aplikace: anonymní identita, databáze sdílených cest, serverové funkce a upozornění na změnu otevřené sdílené cesty. Aplikace Supabase využívá také k vyhledání letenek.</li>
 <li><strong>ExchangeRate-API</strong> (<code>open.er-api.com</code>, <a href="https://www.exchangerate-api.com/terms">podmínky</a>) – veřejné API kurzů měn. Aplikace stahuje celou tabulku kurzů; požadavek neobsahuje osobní údaje ani údaje o tvých cestách. Jde o technický požadavek, při němž služba jako u každého spojení může vidět IP adresu zařízení.</li>
 <li><strong>Travelpayouts / Aviasales</strong> – nabídky levných letenek. Dotaz posílá naše serverová funkce (ne tvoje zařízení) a obsahuje odlet a případně cíl (kódy letišť či měst), měsíc, měnu a trh; tvůj účet ani IP adresu serverová funkce nepředává. Odkaz na nabídku se otevře v prohlížeči na stránkách Aviasales a může nést identifikátor partnerského programu provozovatele aplikace.</li>
 <li><strong>Odkazy na partnery</strong> – Airalo, Saily (eSIM), Skyscanner, Google Flights (letenky), Booking.com, Trip.com, Agoda (ubytování), Rentalcars.com, KAYAK (půjčovny aut), Google Maps a Tripadvisor (restaurace). Jde o <strong>odkazy, které se otevřou v prohlížeči</strong>. Do adresy se podle odkazu doplní údaje potřebné k předvyplnění nabídky: cílová destinace nebo město, případně termín cesty a kódy letišť. Jde o otevření externí stránky; aplikace partnerům nepředává osobní údaje. Po otevření stránky platí zásady daného partnera.</li>
@@ -104,44 +81,34 @@ E-mail: <a href="mailto:travelos.privacy@gmail.com">travelos.privacy@gmail.com</
 <p><strong>Provize.</strong> Odkazy na nabídky letenek z Aviasales mohou být partnerské: pokud přes ně něco koupíš, může provozovatel aplikace od partnera získat provizi, bez dopadu na cenu pro tebe. Samotné otevření odkazu provizi nezakládá.</p>
 
 <h2>Právní základy zpracování</h2>
-<p>Údaje, které zůstávají jen v tvém zařízení (viz výše), na našich serverech nezpracováváme a nemáme k nim přístup. Údaje zpracovávané na serveru zpracováváme na těchto základech podle nařízení GDPR:</p>
+<p>Údaje, které zůstávají jen v tvém zařízení, na našich serverech nezpracováváme a nemáme k nim přístup. Údaje na serveru zpracováváme na těchto základech podle nařízení GDPR:</p>
 <ul>
-<li><strong>Plnění smlouvy</strong> (čl. 6 odst. 1 písm. b): účet a přihlášení, záloha a synchronizace tvých dat, ukládání cest, itinerářů, seznamů, letů, checklistů, výdajů, vzpomínek a fotografií, sdílení cest s členy, které určíš, a vyhledání letenek.</li>
-<li><strong>Oprávněný zájem</strong> (čl. 6 odst. 1 písm. f): <em>zabezpečení služby a ochrana před zneužitím</em> – omezení počtu volání serverové funkce (počítadlo pod identifikátorem účtu nebo hashem IP adresy), aby jeden volající nevyčerpal limity služby a nevznikaly zbytečné náklady; <em>řešení technických chyb</em> – zpracování hlášení problému, které jsi nám sám(sama) poslal(a), za účelem vyřešení nahlášeného problému.</li>
+<li><strong>Plnění smlouvy</strong> (čl. 6 odst. 1 písm. b): anonymní identita, sdílení cest s lidmi, kterým pošleš odkaz, a vyhledání letenek.</li>
+<li><strong>Oprávněný zájem</strong> (čl. 6 odst. 1 písm. f): <em>zabezpečení služby a ochrana před zneužitím</em> – omezení počtu volání (počítadlo pod hashem IP adresy) a mazání opuštěných sdílených cest; <em>řešení technických chyb</em> – zpracování hlášení problému, které jsi nám sám(sama) poslal(a).</li>
 <li><strong>Souhlas</strong> (čl. 6 odst. 1 písm. a): jen u <em>technických údajů v hlášení problému</em>. Ve výchozím stavu jsou vypnuté a přidají se, jen když přepínač sám zapneš a hlášení odešleš. Souhlas můžeš odvolat; odvoláním není dotčena zákonnost zpracování před ním.</li>
-<li><strong>Právní povinnost</strong> (čl. 6 odst. 1 písm. c): jen vyřízení tvých žádostí podle GDPR (ověření totožnosti a odpověď).</li>
+<li><strong>Právní povinnost</strong> (čl. 6 odst. 1 písm. c): vyřízení tvých žádostí podle GDPR.</li>
 </ul>
 
 <h2>Jak dlouho údaje uchováváme a jak je smazat</h2>
 <ul>
 <li><strong>V zařízení</strong> zůstávají data, dokud je nesmažeš nebo neodinstaluješ aplikaci. Lokální záznam o používání je omezen na posledních 200 událostí a 20 chyb.</li>
-<li><strong>Účet a obsah na serveru</strong> (profil, cesty, seznamy, lety, checklisty, výdaje, vzpomínky, fotografie, členství): po dobu existence účtu; mažou se smazáním účtu podle postupu níže.</li>
-<li><strong>Pozvánky a odkazy ke sdílení:</strong> pozvánka (včetně e-mailové adresy) se uchovává po dobu, kdy je potřebná k účelu sdílení cesty; mažou se mimo jiné smazáním účtu podle postupu níže.</li>
-<li><strong>Počítadlo limitu volání</strong> (identifikátor účtu nebo hash IP adresy a počet volání): podle současné implementace se záznamy starší než dva dny odstraňují.</li>
-<li><strong>Provozní záznamy infrastruktury</strong> (Supabase, GitHub Pages): jejich uchování řídí poskytovatelé podle svých zásad.</li>
-<li><strong>Hlášení problému</strong>, které nám odešleš, uchováváme po dobu potřebnou k vyřešení nahlášeného problému.</li>
-<li><strong>Smazání účtu v aplikaci</strong> (Profil → Smazat účet, s dvojím potvrzením): server smaže účet včetně e-mailové adresy a profil, destinace, města, letiště, lety, checklisty, výdaje, vzpomínky, fotografie v úložišti a pozvánky nesoucí e-mailové adresy; odkazy ke sdílení vytvořené účtem se zruší. <strong>Sdílená cesta se ostatním členům nemaže</strong> – přejde na dalšího člena (tvé osobní věci na ní se smažou); pokud na cestě nikdo další není, smaže se celá. Po potvrzení ze serveru se smažou i lokální data účtu v zařízení. Smazání je nevratné.</li>
-<li><strong>Bez aplikace</strong> viz <a href="../delete-account/">Smazání účtu a dat</a>.</li>
-<li>Smazáním nezmizí kopie, které jsi sám(sama) poslal(a) jinam (například hlášení problému, exportovaný soubor nebo sdílená karta), ani záznamy poskytovatelů infrastruktury, které nejsou pod kontrolou aplikace.</li>
+<li><strong>Sdílená cesta na serveru</strong> zůstává, dokud vlastník neukončí sdílení, cestu nesmaže nebo nesmaže své údaje ze serveru. Cestu, kterou nikdo dva roky neotevřel, můžeme smazat.</li>
+<li><strong>Anonymní identita</strong> zůstává, dokud ji nesmažeš.</li>
+<li><strong>Smazání v aplikaci</strong> (Nastavení → Smazat moje údaje ze serveru; nabídka se objeví, když na serveru něco máš): ukončí všechna tvoje sdílení (ostatním zůstanou kopie) a smaže anonymní identitu včetně členství a přezdívek. Tvoje cesty v telefonu zůstanou; cesty, které s tebou sdílí jiní, z telefonu zmizí.</li>
+<li><strong>Počítadlo limitu volání</strong> (hash IP adresy a počet volání): podle současné implementace se záznamy starší než dva dny odstraňují.</li>
+<li><strong>Provozní záznamy infrastruktury</strong> včetně IP adres (Supabase, GitHub Pages): jejich uchování řídí poskytovatelé podle svých zásad.</li>
+<li><strong>Hlášení problému</strong>, které nám odešleš, uchováváme po dobu potřebnou k jeho vyřešení.</li>
+<li><strong>Bez aplikace</strong> viz <a href="../delete-account/">Smazání dat</a>.</li>
 </ul>
 
 <h2>Tvoje práva</h2>
-<p>Podle GDPR máš v rozsahu stanoveném právními předpisy u údajů, které zpracováváme, tato práva. Uplatníš je e-mailem na <a href="mailto:travelos.privacy@gmail.com">travelos.privacy@gmail.com</a>.</p>
-<ul>
-<li><strong>Přístup</strong> k údajům a jejich kopie. Svá data vidíš také v aplikaci a můžeš je exportovat do souboru (Nastavení → Data; bez fotografií).</li>
-<li><strong>Oprava.</strong> Údaje upravíš přímo v aplikaci; po přihlášení se změna přenese i na server.</li>
-<li><strong>Výmaz.</strong> Jednotlivé záznamy smažeš v aplikaci; účet a data na serveru podle <a href="../delete-account/">Smazání účtu a dat</a>.</li>
-<li><strong>Omezení zpracování</strong> a <strong>přenositelnost</strong> (u údajů zpracovávaných na základě smlouvy).</li>
-<li><strong>Námitka</strong> proti zpracování založenému na oprávněném zájmu.</li>
-<li><strong>Odvolání souhlasu</strong>, který je právním základem (technické údaje v hlášení problému); odvoláním není dotčena zákonnost zpracování před ním.</li>
-<li><strong>Stížnost</strong> u dozorového úřadu, zejména v zemi svého bydliště nebo práce; v České republice u <a href="https://uoou.gov.cz/">Úřadu pro ochranu osobních údajů</a>.</li>
-</ul>
-<p><strong>Ověření totožnosti.</strong> Žádost posílej z e-mailové adresy účtu (u pozvaných z adresy uvedené v pozvánce). Bez ověření totožnosti nemusíme žádosti vyhovět.</p>
-<p><strong>Lhůta.</strong> Žádosti vyřizujeme bez zbytečného odkladu, nejpozději do jednoho měsíce od jejich obdržení. Tuto lhůtu lze podle čl. 12 odst. 3 GDPR prodloužit o další dva měsíce, je-li to nutné s ohledem na složitost a počet žádostí; o prodloužení informujeme do jednoho měsíce od obdržení žádosti.</p>
+<p>Podle GDPR máš v rozsahu stanoveném právními předpisy u údajů, které zpracováváme, právo na <strong>přístup</strong> a kopii, <strong>opravu</strong>, <strong>výmaz</strong>, <strong>omezení zpracování</strong>, <strong>přenositelnost</strong>, <strong>námitku</strong> proti zpracování založenému na oprávněném zájmu, <strong>odvolání souhlasu</strong> a <strong>stížnost</strong> u dozorového úřadu (v České republice <a href="https://uoou.gov.cz/">Úřad pro ochranu osobních údajů</a>). Uplatníš je e-mailem na <a href="mailto:travelos.privacy@gmail.com">travelos.privacy@gmail.com</a>. Svá data vidíš v aplikaci, upravíš je tam a můžeš je exportovat (Nastavení → Data).</p>
+<p><strong>Ověření.</strong> Protože o tobě nemáme e-mail ani jméno, potřebujeme žádost spárovat s údaji jinak (například odkazem na cestu, jejím názvem a tvou přezdívkou). Pokud to spolehlivě nejde, nemusíme umět žádosti vyhovět.</p>
+<p><strong>Lhůta.</strong> Žádosti vyřizujeme bez zbytečného odkladu, nejpozději do jednoho měsíce; lhůtu lze podle čl. 12 odst. 3 GDPR prodloužit o další dva měsíce, o čemž tě budeme informovat.</p>
 
 <h2>Mezinárodní předávání údajů</h2>
-<p>Databáze, ověřování účtů a úložiště souborů našeho projektu u služby Supabase jsou provozovány v regionu <code>eu-north-1</code> (Stockholm). Podle zpracovatelského dodatku (DPA) poskytovatele jsou data ve zvoleném regionu ukládána a primárně zpracovávána; poskytovatel je může zpracovávat i v místech, kde on nebo jeho subdodavatelé mají zařízení, a pro předávání údajů mimo EHP dodatek odkazuje na standardní smluvní doložky. Znění: <a href="https://supabase.com/legal/dpa">supabase.com/legal/dpa</a>.</p>
-<p>Google ve svých zásadách uvádí, že provozuje servery po celém světě a že informace mohou být zpracovávány na serverech mimo zemi, kde uživatel žije. To se může týkat i autentizačních e-mailů odesílaných přes Gmail SMTP.</p>
+<p>Databáze a ověřování našeho projektu u služby Supabase jsou provozovány v regionu <code>eu-north-1</code> (Stockholm). Podle zpracovatelského dodatku (DPA) poskytovatele jsou data ve zvoleném regionu ukládána a primárně zpracovávána; poskytovatel je může zpracovávat i v místech, kde on nebo jeho subdodavatelé mají zařízení, a pro předávání údajů mimo EHP dodatek odkazuje na standardní smluvní doložky. Znění: <a href="https://supabase.com/legal/dpa">supabase.com/legal/dpa</a>.</p>
+<p>Google ve svých zásadách uvádí, že provozuje servery po celém světě a že informace mohou být zpracovávány na serverech mimo zemi, kde uživatel žije.</p>
 
 <h2>Tento web</h2>
 <p>Web je statická stránka na GitHub Pages. Nepoužívá cookies, analytiku ani sledovací skripty a nenačítá nic z cizích serverů. Při zobrazení stránky může provozovatel hostingu zpracovávat technické údaje podle vlastních zásad.</p>
@@ -149,6 +116,6 @@ E-mail: <a href="mailto:travelos.privacy@gmail.com">travelos.privacy@gmail.com</
 <h2>Změny</h2>
 <p>Tyto zásady můžeme aktualizovat. Platí vždy aktuální znění s uvedeným datem poslední úpravy. Aplikace na tuto stránku odkazuje z Nastavení → Zásady ochrany soukromí.</p>
 </div></main>
-<footer><div class="wrap"><a href="../">Zpět na úvod</a><a href="../delete-account/">Smazání účtu</a></div></footer>
+<footer><div class="wrap"><a href="../">Zpět na úvod</a><a href="../delete-account/">Smazání dat</a></div></footer>
 </body>
 </html>
