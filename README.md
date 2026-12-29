@@ -7,8 +7,9 @@ Samostatný projekt – neobsahuje kód aplikace ani submodul.
 ## Struktura
 - `index.html` – landing page
 - `privacy/index.html` – zásady ochrany soukromí (správce Ludvík Peikert)
-- `index.html`, `share/`, `report/` – jediné stránky se skriptem; skript je v `assets/` (`home.js`, `share.js`, `report.js`), protože CSP v `<meta>` inline skripty nepovoluje
-- `index.html` obsahuje mapu světa jako SVG mezi značkami `<!-- map -->`; generuje ji `node tools/build-map.mjs ../TravelOS/app/assets/data` z dat aplikace (Natural Earth, volné dílo). Vybarvování řeší `assets/home.js`, nic neukládá ani neodesílá
+- `index.html`, `share/`, `report/` – jediné stránky se skriptem; skript je v `assets/` (`home.js`, `lang.js`, `share.js`, `report.js`), protože CSP v `<meta>` inline skripty nepovoluje
+- `index.html` a `cs/`, `en/`, … `ko/` – úvodní stránka v 15 jazycích aplikace. **Generují se**, needituj je ručně: texty jsou v `tools/texts.mjs`, šablona v `tools/build.mjs`, příkaz `node tools/build.mjs ../TravelOS/app` (mapa a názvy zemí z dat aplikace, popisky z jejích ARB souborů). Adresa bez jazyka přesměruje podle prohlížeče (`assets/lang.js`), nic si nepamatuje
+- `assets/share-texts.js` – texty pozvánky, taky generované
 - `assets/img/` – výřezy ze snímků aplikace (`store_assets_draft/android` v repu aplikace)
 - `assets/` – CSS, ikona aplikace, písmo Nunito Sans (SIL OFL, viz `assets/OFL.txt`)
 
@@ -29,4 +30,4 @@ Workflow nepoužíváme: deploy z větve je nejjednodušší a nic navíc nevyž
 - případně vlastní doména (soubor `CNAME`).
 
 ## Po změně CSS nebo skriptu
-Zvyš číslo v `?v=2` u odkazů na `style.css` a skripty ve všech stránkách. GitHub Pages je nechává v mezipaměti deset minut a nová stránka se starým stylem vypadá rozbitě.
+Zvyš číslo `V` v `tools/build.mjs` a `?v=` u odkazů v ručně psaných stránkách (`share/`, `report/`, `privacy/`, `delete-account/`, `email-confirmed/`) i v odkazu na `share-texts.js`. GitHub Pages soubory nechává v mezipaměti deset minut a nová stránka se starým stylem vypadá rozbitě.

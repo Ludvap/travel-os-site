@@ -9,10 +9,15 @@
   var form = document.getElementById("find");
   var input = document.getElementById("country");
   var clear = document.getElementById("clear");
-  var labels = { visited: "navštíveno", planned: "naplánováno", wishlist: "na seznamu přání" };
+  var labels = {};
+  document.querySelectorAll(".paint fieldset label").forEach(function (l) {
+    labels[l.querySelector("input").value] = l.querySelector("span").textContent;
+  });
+  var lang = root.lang;
+  var text = function (key, n) { return say.getAttribute("data-" + key).replace("{n}", function () { return n; }); };
   var sample = true;
   var fold = function (s) {
-    return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().toLowerCase();
+    return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\u0131/g, "i").trim().toLowerCase();
   };
   var status = function (p) { return p.getAttribute("class") || ""; };
 
@@ -31,10 +36,10 @@
     var name = p.getAttribute("data-n");
     if (toggle && status(p) === brush) {
       p.removeAttribute("class");
-      say.textContent = name + ": odebráno.";
+      say.textContent = text("removed", name);
     } else {
       p.setAttribute("class", brush);
-      say.textContent = name + ": " + labels[brush] + ".";
+      say.textContent = name + ": " + labels[brush];
     }
     count();
   }
@@ -49,7 +54,7 @@
     var hit = paths.find(function (p) { return fold(p.getAttribute("data-n")) === q; }) ||
       paths.find(function (p) { return fold(p.getAttribute("data-n")).indexOf(q) === 0; });
     if (!hit) {
-      say.textContent = "„" + input.value.trim() + "“ na téhle zjednodušené mapě není.";
+      say.textContent = text("missing", input.value.trim());
       return;
     }
     mark(hit, false);
@@ -60,12 +65,12 @@
   clear.addEventListener("click", function () {
     empty();
     count();
-    say.textContent = "Mapa je prázdná.";
+    say.textContent = text("empty");
   });
 
   var list = document.getElementById("countries");
   paths.map(function (p) { return p.getAttribute("data-n"); })
-    .sort(function (a, b) { return a.localeCompare(b, "cs"); })
+    .sort(function (a, b) { return a.localeCompare(b, lang); })
     .forEach(function (n) {
       var o = document.createElement("option");
       o.value = n;
@@ -74,6 +79,10 @@
   // On a phone the map is wider than the screen; open it on Europe.
   var sea = map.parentNode;
   sea.scrollLeft = map.getBoundingClientRect().width * 0.53 - sea.clientWidth / 2;
-  say.textContent = "Tohle je ukázka. Klepni na zemi a začni kreslit svoji mapu.";
+  say.textContent = text("start");
   count();
+
+  var menu = document.querySelector(".lang");
+  document.addEventListener("click", function (e) { if (!menu.contains(e.target)) menu.open = false; });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") menu.open = false; });
 })();
