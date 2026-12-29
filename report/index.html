@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#11607A">
+<title>Nahlášení nezákonného obsahu – Globefolio</title>
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="stylesheet" href="../assets/style.css">
+<style>form label{display:block;margin:1rem 0 .25rem;font-weight:600}form input,form textarea,form select{width:100%;box-sizing:border-box;padding:.6rem;font:inherit}form .check{display:flex;gap:.6rem;font-weight:400}form .check input{width:auto}form button{margin-top:1.2rem;padding:.8rem 1.6rem;border:0;border-radius:999px;background:var(--brand);color:var(--bg);font:inherit;font-weight:700}</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="../"><img src="../assets/icon-192.png" alt="" width="36" height="36">Globefolio</a></div></header>
+<main><div class="wrap">
+<h1>Nahlášení nezákonného obsahu</h1>
+<p>Sdílené cesty v aplikaci Globefolio mohou obsahovat text od uživatelů (název, poznámku, itinerář, přezdívky). Pokud v nich najdeš něco, co považuješ za nezákonné, nahlas to tady. <em>English version below the form.</em></p>
+<form id="f">
+<label for="kind">Čeho se oznámení týká / Type</label>
+<select id="kind"><option>Nezákonný obsah / Illegal content</option><option>Zneužívání dětí / Child sexual abuse</option><option>Porušení autorských nebo jiných práv / Rights infringement</option><option>Osobní údaje / Personal data</option><option>Jiné / Other</option></select>
+<label for="where">Kde obsah je (odkaz na cestu, její název, přezdívka autora) / Where is it</label>
+<input id="where" required>
+<label for="why">Proč je podle tebe nezákonný / Why you consider it illegal</label>
+<textarea id="why" rows="5" required></textarea>
+<label for="name">Tvoje jméno / Your name</label>
+<input id="name" autocomplete="name">
+<label for="mail">Tvůj e-mail / Your e-mail</label>
+<input id="mail" type="email" autocomplete="email">
+<p class="note">Jméno a e-mail nemusíš vyplnit, pokud oznamuješ zneužívání dětí. / Not required for child sexual abuse.</p>
+<label class="check"><input type="checkbox" id="faith" required><span>Prohlašuji, že údaje jsou podle mého nejlepšího vědomí přesné a úplné. / I confirm in good faith that this is accurate and complete.</span></label>
+<button type="submit">Připravit e-mail / Prepare e-mail</button>
+</form>
+<p class="note">Tlačítko otevře tvoji poštovní aplikaci s vyplněnou zprávou; odešleš ji sám. Stránka nikam nic neposílá ani neukládá. Když se pošta neotevře, napiš na <a href="mailto:travelos.privacy@gmail.com">travelos.privacy@gmail.com</a>.</p>
+
+<h2>Co se stane potom</h2>
+<p>Přijetí potvrdíme e-mailem, oznámení posoudí člověk (žádné automatické rozhodování) a o výsledku tě vyrozumíme. Nezákonný obsah nebo celou sdílenou cestu můžeme odstranit ze serveru. Vlastníkovi cesty sdělíme důvod, pokud ho máme jak kontaktovat. Nesouhlasíš-li s rozhodnutím, napiš na stejnou adresu; můžeš se také obrátit na soud nebo na Český telekomunikační úřad, koordinátora digitálních služeb.</p>
+<h2>Pravidla sdíleného obsahu</h2>
+<p>Do sdílených cest a přezdívek nepatří nic, co porušuje zákon: zejména zneužívání dětí, výhrůžky, nenávistné projevy, osobní údaje jiných lidí bez jejich vědomí a obsah porušující cizí práva. Takový obsah odstraníme.</p>
+<h2>Kontaktní místo (DSA)</h2>
+<p>Provozovatel: Ludvík Peikert. Kontaktní místo pro uživatele, orgány členských států, Komisi a Sbor podle čl. 11 a 12 nařízení (EU) 2022/2065: <a href="mailto:travelos.privacy@gmail.com">travelos.privacy@gmail.com</a>. Jazyky komunikace: čeština, angličtina.</p>
+
+<h2 lang="en">English</h2>
+<div lang="en">
+<p>Use the form above to report content in a shared trip that you consider illegal. It prepares an e-mail that you send yourself. We confirm receipt, a person reviews the notice, and we tell you the outcome. We may remove the content or the shared trip from the server and tell its owner why, where we can reach them. You may object by e-mail, go to court, or contact the Czech Telecommunication Office (Digital Services Coordinator).</p>
+<p>Not allowed in shared trips and nicknames: anything unlawful, in particular child sexual abuse material, threats, hate speech, other people’s personal data without their knowledge, and content infringing others’ rights.</p>
+<p>Point of contact under Articles 11 and 12 of Regulation (EU) 2022/2065: Ludvík Peikert, <a href="mailto:travelos.privacy@gmail.com">travelos.privacy@gmail.com</a>. Languages: Czech, English.</p>
+</div>
+</div></main>
+<footer><div class="wrap"><a href="../">O aplikaci</a><a href="../privacy/">Zásady ochrany soukromí</a></div></footer>
+<script>
+document.getElementById("f").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var v = function (id) { return document.getElementById(id).value; };
+  var body = "Typ / Type: " + v("kind") + "\nKde / Where: " + v("where") +
+    "\n\nDůvod / Reason:\n" + v("why") + "\n\nJméno / Name: " + v("name") +
+    "\nE-mail: " + v("mail") +
+    "\n\nProhlašuji v dobré víře, že údaje jsou přesné a úplné. / Submitted in good faith.";
+  location.href = "mailto:travelos.privacy@gmail.com?subject=" +
+    encodeURIComponent("Oznámení obsahu / Content notice") + "&body=" + encodeURIComponent(body);
+});
+</script>
+</body>
+</html>

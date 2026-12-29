@@ -24,7 +24,7 @@ E-mail: <a href="mailto:travelos.privacy@gmail.com">travelos.privacy@gmail.com</
 <li>Aplikace <strong>nemá registraci</strong>. Nechce po tobě e-mail, heslo ani jméno. Tvoje data jsou uložená v telefonu.</li>
 <li>Na server (služba Supabase) jde jen <strong>cesta, kterou se rozhodneš sdílet</strong>, nebo ke které se sám(sama) přes odkaz připojíš.</li>
 <li>Fotografie ke vzpomínkám aplikace nikam nenahrává ani nezálohuje.</li>
-<li>Aplikace neobsahuje reklamní ani sledovací službu třetí strany. Vlastní záznamy o používání a chybách zůstávají v telefonu a odešlou se jen v hlášení problému, které sám sestavíš a odešleš. Knihovna Google ML Kit pro rozpoznání textu může Googlu odesílat technické údaje pro diagnostiku (viz „Analytika a diagnostika").</li>
+<li>Aplikace neobsahuje reklamní ani sledovací službu třetí strany. Vlastní záznamy o používání a chybách zůstávají v telefonu a odešlou se jen v hlášení problému, které sám sestavíš a odešleš. Knihovna Google ML Kit pro rozpoznání textu může na iOS odesílat Googlu technické údaje pro diagnostiku; ve verzi pro Android je jejich odesílání z aplikace odebrané.</li>
 <li>Údaje na serveru můžeš smazat v aplikaci.</li>
 </ul>
 
@@ -60,7 +60,7 @@ E-mail: <a href="mailto:travelos.privacy@gmail.com">travelos.privacy@gmail.com</
 
 <h2>Analytika a diagnostika</h2>
 <ul>
-<li>Aplikace v současné verzi neobsahuje reklamní ani sledovací službu třetí strany a lokální záznam o používání <strong>sama neodesílá</strong>. Výjimkou jsou technické údaje knihovny Google ML Kit popsané v části „Externí služby".</li>
+<li>Aplikace v současné verzi neobsahuje reklamní ani sledovací službu třetí strany a lokální záznam o používání <strong>sama neodesílá</strong>. Výjimkou mohou být na iOS technické údaje knihovny Google ML Kit popsané v části „Externí služby".</li>
 <li>V zařízení se vede omezený lokální záznam: až 200 posledních událostí z uzavřeného seznamu (například otevření aplikace, vytvoření cesty, přidání letu, otevření partnerského odkazu; u partnerského odkazu je uveden identifikátor partnera, nikoli adresa) a až 20 posledních chyb (čas, text chyby a první řádek zásobníku volání). Záznam zůstává v zařízení; v Profilu ho můžeš zobrazit a smazat.</li>
 <li><strong>Hlášení problému</strong> (Nastavení → Nahlásit problém) sestavuješ sám(sama): celý text vidíš před odesláním a odešle se přes systémové sdílení, aplikací a příjemcem, které si vybereš. Kategorie a tvůj popis jsou součástí vždy; <strong>technické údaje jsou ve výchozím stavu vypnuté</strong> a přidají se jen po zapnutí přepínače. Pak obsahují: verzi a číslo buildu aplikace, platformu a verzi systému, jazyk, jednotku vzdálenosti, zda probíhá synchronizace (ano/ne – bez identifikátoru), počet zaznamenaných událostí a posledních až 20 chyb. Aplikace se z textu chyb pokouší odstranit e-mailové adresy, odkazy, identifikátory, tokeny, cesty k souborům a názvy a poznámky tvých cest; odstranění je automatické a nelze ho zaručit, proto si text před odesláním přečti.</li>
 </ul>
@@ -76,7 +76,7 @@ E-mail: <a href="mailto:travelos.privacy@gmail.com">travelos.privacy@gmail.com</
 <li><strong>Travelpayouts / Aviasales</strong> – nabídky levných letenek. Dotaz posílá naše serverová funkce (ne tvoje zařízení) a obsahuje odlet a případně cíl (kódy letišť či měst), měsíc, měnu a trh; tvůj účet ani IP adresu serverová funkce nepředává. Odkaz na nabídku se otevře v prohlížeči na stránkách Aviasales a může nést identifikátor partnerského programu provozovatele aplikace.</li>
 <li><strong>Odkazy na partnery</strong> – Airalo, Saily (eSIM), Skyscanner, Google Flights (letenky), Booking.com, Trip.com, Agoda (ubytování), Rentalcars.com, KAYAK (půjčovny aut), Google Maps a Tripadvisor (restaurace). Jde o <strong>odkazy, které se otevřou v prohlížeči</strong>. Do adresy se podle odkazu doplní údaje potřebné k předvyplnění nabídky: cílová destinace nebo město, případně termín cesty a kódy letišť. Jde o otevření externí stránky; aplikace partnerům nepředává osobní údaje. Po otevření stránky platí zásady daného partnera.</li>
 <li><strong>Mapy a úřady</strong> – u města lze otevřít vyhledání v Google Maps nebo Apple Maps (do adresy se doplní název a poloha města) a u destinace odkazy na stránky ministerstev zahraničí. Otevírají se v externí aplikaci nebo prohlížeči.</li>
-<li><strong>Rozpoznání textu z potvrzení rezervace</strong> probíhá v zařízení pomocí knihovny Google ML Kit a vestavěného modelu. Aplikace obrázek ani rozpoznaný text sama neodesílá. ML Kit spolu s podpůrnou službou Google Data Transport může Googlu odesílat technické údaje pro diagnostiku a statistiky používání knihovny, například informace o zařízení, identifikátor a verzi aplikace, identifikátor instalace, výkonnostní metriky, konfiguraci volání knihovny, typy událostí a kódy chyb. Aplikace knihovně nepředává jméno, e-mail ani identifikátor účtu a provozovatel aplikace tyto údaje nepoužívá k reklamě ani sledování. Obrázky a rozpoznaný text nejsou mezi údaji, které Google v aktuálním <a href="https://developers.google.com/ml-kit/ios-data-disclosure">přehledu</a> pro ML Kit na iOS uvádí.</li>
+<li><strong>Rozpoznání textu z potvrzení rezervace</strong> probíhá v zařízení pomocí knihovny Google ML Kit a vestavěného modelu. Aplikace obrázek ani rozpoznaný text sama neodesílá. Ve verzi pro Android je z aplikace odebraná součást, přes kterou ML Kit odesílá technické údaje Googlu. Na iOS může ML Kit spolu s podpůrnou službou Google Data Transport Googlu odesílat technické údaje pro diagnostiku a statistiky používání knihovny, například informace o zařízení, identifikátor a verzi aplikace, identifikátor instalace, výkonnostní metriky, konfiguraci volání knihovny, typy událostí a kódy chyb. Aplikace knihovně nepředává jméno, e-mail ani identifikátor účtu a provozovatel aplikace tyto údaje nepoužívá k reklamě ani sledování. Obrázky a rozpoznaný text nejsou mezi údaji, které Google v aktuálním <a href="https://developers.google.com/ml-kit/ios-data-disclosure">přehledu</a> pro ML Kit na iOS uvádí.</li>
 </ul>
 <p><strong>Provize.</strong> Odkazy na nabídky letenek z Aviasales mohou být partnerské: pokud přes ně něco koupíš, může provozovatel aplikace od partnera získat provizi, bez dopadu na cenu pro tebe. Samotné otevření odkazu provizi nezakládá.</p>
 
@@ -110,12 +110,14 @@ E-mail: <a href="mailto:travelos.privacy@gmail.com">travelos.privacy@gmail.com</
 <p>Databáze a ověřování našeho projektu u služby Supabase jsou provozovány v regionu <code>eu-north-1</code> (Stockholm). Podle zpracovatelského dodatku (DPA) poskytovatele jsou data ve zvoleném regionu ukládána a primárně zpracovávána; poskytovatel je může zpracovávat i v místech, kde on nebo jeho subdodavatelé mají zařízení, a pro předávání údajů mimo EHP dodatek odkazuje na standardní smluvní doložky. Znění: <a href="https://supabase.com/legal/dpa">supabase.com/legal/dpa</a>.</p>
 <p>Google ve svých zásadách uvádí, že provozuje servery po celém světě a že informace mohou být zpracovávány na serverech mimo zemi, kde uživatel žije.</p>
 
+<h2>Oznámení obsahu</h2>
+<p>Když nám pošleš oznámení o nezákonném obsahu (<a href="../report/">formulář</a>), zpracujeme jméno, e-mail a text oznámení, abychom ho vyřídili a odpověděli ti. Právním základem je právní povinnost podle nařízení (EU) 2022/2065 (čl. 6 odst. 1 písm. c GDPR). Uchováváme je nejdéle tři roky kvůli doložení postupu.</p>
 <h2>Tento web</h2>
 <p>Web je statická stránka na GitHub Pages. Nepoužívá cookies, analytiku ani sledovací skripty a nenačítá nic z cizích serverů. Při zobrazení stránky může provozovatel hostingu zpracovávat technické údaje podle vlastních zásad.</p>
 
 <h2>Změny</h2>
 <p>Tyto zásady můžeme aktualizovat. Platí vždy aktuální znění s uvedeným datem poslední úpravy. Aplikace na tuto stránku odkazuje z Nastavení → Zásady ochrany soukromí.</p>
 </div></main>
-<footer><div class="wrap"><a href="../">Zpět na úvod</a><a href="../delete-account/">Smazání dat</a></div></footer>
+<footer><div class="wrap"><a href="../report/">Nahlásit obsah</a><a href="../">Zpět na úvod</a><a href="../delete-account/">Smazání dat</a></div></footer>
 </body>
 </html>
