@@ -1,12 +1,13 @@
 # travel-os-site
 
-Veřejný statický web aplikace **Globefolio** (dříve Travel OS): landing page, `/privacy`, `/delete-account` a `/email-confirmed`. Název repozitáře a URL zůstávají `travel-os-site`. Čisté HTML/CSS bez frameworku, bez buildu, bez JS, bez cookies a analytiky.
+Veřejný statický web aplikace **Globefolio** (dříve Travel OS): landing page, `/privacy`, `/delete-account` a `/email-confirmed`. Název repozitáře a URL zůstávají `travel-os-site`. Čisté HTML/CSS bez frameworku, bez buildu, bez cookies a analytiky.
 
 Samostatný projekt – neobsahuje kód aplikace ani submodul.
 
 ## Struktura
 - `index.html` – landing page
 - `privacy/index.html` – zásady ochrany soukromí (správce Ludvík Peikert)
+- `share/`, `report/` – jediné stránky se skriptem; skript je v `assets/<stránka>.js`, protože CSP v `<meta>` inline skripty nepovoluje
 - `assets/` – CSS, ikona aplikace, písmo Nunito Sans (SIL OFL, viz `assets/OFL.txt`)
 
 ## Lokálně

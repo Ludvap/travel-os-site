@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="cs">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#11607A">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#11607A">
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <title>Pozvánka k cestě – Globefolio</title>
 <link rel="icon" href="../favicon.png" type="image/png">
 <link rel="stylesheet" href="../assets/style.css">
-<style>.open{display:inline-block;padding:.8rem 1.6rem;border-radius:999px;background:var(--brand);color:var(--bg);font-weight:700;text-decoration:none}</style>
+<style>.open[hidden]{display:none}.open:not([hidden]){display:inline-block;padding:.8rem 1.6rem;border-radius:999px;background:var(--brand);color:var(--bg);font-weight:700;text-decoration:none}</style>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="../"><img src="../assets/icon-192.png" alt="" width="36" height="36">Globefolio</a></div></header>
@@ -18,28 +18,6 @@
 <noscript><p>Tahle stránka potřebuje JavaScript, aby mohla otevřít aplikaci.</p></noscript>
 </div></div></main>
 <footer><div class="wrap"><a href="../">O aplikaci</a><a href="../privacy/">Zásady ochrany soukromí</a></div></footer>
-<script>
-// The token stays behind "#": the browser never sends that part to the server.
-(function () {
-  var english = !/^(cs|sk)/i.test(navigator.language || "");
-  if (english) {
-    document.documentElement.lang = "en";
-    document.querySelectorAll("[data-en]").forEach(function (el) {
-      el.textContent = el.getAttribute("data-en");
-    });
-  }
-  var token = location.hash.slice(1);
-  if (!/^[0-9a-f]{64}$/.test(token)) {
-    document.getElementById("lead").textContent = english
-      ? "This link is incomplete. Ask for it to be sent again."
-      : "Odkaz není celý. Nech si ho poslat znovu.";
-    return;
-  }
-  var scheme = /[?&]app=dev(&|$)/.test(location.search) ? "travelos-dev" : "travelos";
-  var open = document.getElementById("open");
-  open.href = scheme + "://share/" + token;
-  open.hidden = false;
-})();
-</script>
+<script src="../assets/share.js"></script>
 </body>
 </html>

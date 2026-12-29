@@ -1,7 +1,8 @@
 <!doctype html>
 <html lang="cs">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#11607A">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#11607A">
+<meta name="referrer" content="no-referrer">
 <title>Nahlášení nezákonného obsahu – Globefolio</title>
 <link rel="icon" href="../favicon.png" type="image/png">
 <link rel="stylesheet" href="../assets/style.css">
@@ -44,17 +45,6 @@
 </div>
 </div></main>
 <footer><div class="wrap"><a href="../">O aplikaci</a><a href="../privacy/">Zásady ochrany soukromí</a></div></footer>
-<script>
-document.getElementById("f").addEventListener("submit", function (e) {
-  e.preventDefault();
-  var v = function (id) { return document.getElementById(id).value; };
-  var body = "Typ / Type: " + v("kind") + "\nKde / Where: " + v("where") +
-    "\n\nDůvod / Reason:\n" + v("why") + "\n\nJméno / Name: " + v("name") +
-    "\nE-mail: " + v("mail") +
-    "\n\nProhlašuji v dobré víře, že údaje jsou přesné a úplné. / Submitted in good faith.";
-  location.href = "mailto:travelos.privacy@gmail.com?subject=" +
-    encodeURIComponent("Oznámení obsahu / Content notice") + "&body=" + encodeURIComponent(body);
-});
-</script>
+<script src="../assets/report.js"></script>
 </body>
 </html>
