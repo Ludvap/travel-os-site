@@ -7,7 +7,9 @@ Samostatný projekt – neobsahuje kód aplikace ani submodul.
 ## Struktura
 - `index.html` – landing page
 - `privacy/index.html` – zásady ochrany soukromí (správce Ludvík Peikert)
-- `share/`, `report/` – jediné stránky se skriptem; skript je v `assets/<stránka>.js`, protože CSP v `<meta>` inline skripty nepovoluje
+- `index.html`, `share/`, `report/` – jediné stránky se skriptem; skript je v `assets/` (`home.js`, `share.js`, `report.js`), protože CSP v `<meta>` inline skripty nepovoluje
+- `index.html` obsahuje mapu světa jako SVG mezi značkami `<!-- map -->`; generuje ji `node tools/build-map.mjs ../TravelOS/app/assets/data` z dat aplikace (Natural Earth, volné dílo). Vybarvování řeší `assets/home.js`, nic neukládá ani neodesílá
+- `assets/img/` – výřezy ze snímků aplikace (`store_assets_draft/android` v repu aplikace)
 - `assets/` – CSS, ikona aplikace, písmo Nunito Sans (SIL OFL, viz `assets/OFL.txt`)
 
 ## Lokálně
