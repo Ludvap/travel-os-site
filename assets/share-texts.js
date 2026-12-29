@@ -8,7 +8,8 @@ window.shareTexts = {
   "note": "Nothing happens? The app is not installed on this device. Install it and tap this link again.",
   "broken": "This link is incomplete. Ask for it to be sent again.",
   "about": "About the app",
-  "policy": "Privacy policy (CS)",
+  "policy": "Privacy policy",
+  "policyPath": "en/",
   "language": "Language"
  },
  "cs": {
@@ -20,6 +21,7 @@ window.shareTexts = {
   "broken": "Odkaz není celý. Nech si ho poslat znovu.",
   "about": "O aplikaci",
   "policy": "Zásady ochrany soukromí",
+  "policyPath": "",
   "language": "Jazyk"
  },
  "de": {
@@ -30,7 +32,8 @@ window.shareTexts = {
   "note": "Es passiert nichts? Die App ist auf diesem Gerät nicht installiert. Installiere sie und tippe erneut auf den Link.",
   "broken": "Dieser Link ist unvollständig. Lass ihn dir noch einmal schicken.",
   "about": "Über die App",
-  "policy": "Datenschutzerklärung (CS)",
+  "policy": "Datenschutzerklärung (EN)",
+  "policyPath": "en/",
   "language": "Sprache"
  },
  "es": {
@@ -41,7 +44,8 @@ window.shareTexts = {
   "note": "¿No pasa nada? La aplicación no está instalada en este dispositivo. Instálala y vuelve a tocar el enlace.",
   "broken": "Este enlace está incompleto. Pide que te lo envíen de nuevo.",
   "about": "Sobre la aplicación",
-  "policy": "Política de privacidad (CS)",
+  "policy": "Política de privacidad (EN)",
+  "policyPath": "en/",
   "language": "Idioma"
  },
  "fr": {
@@ -52,7 +56,8 @@ window.shareTexts = {
   "note": "Rien ne se passe ? L’application n’est pas installée sur cet appareil. Installez-la, puis touchez de nouveau le lien.",
   "broken": "Ce lien est incomplet. Demandez qu’on vous le renvoie.",
   "about": "À propos de l’application",
-  "policy": "Politique de confidentialité (CS)",
+  "policy": "Politique de confidentialité (EN)",
+  "policyPath": "en/",
   "language": "Langue"
  },
  "it": {
@@ -63,7 +68,8 @@ window.shareTexts = {
   "note": "Non succede nulla? L’app non è installata su questo dispositivo. Installala e tocca di nuovo il link.",
   "broken": "Questo link è incompleto. Chiedi di inviartelo di nuovo.",
   "about": "Informazioni sull’app",
-  "policy": "Informativa sulla privacy (CS)",
+  "policy": "Informativa sulla privacy (EN)",
+  "policyPath": "en/",
   "language": "Lingua"
  },
  "pt": {
@@ -74,7 +80,8 @@ window.shareTexts = {
   "note": "Não acontece nada? A aplicação não está instalada neste dispositivo. Instala-a e toca novamente na ligação.",
   "broken": "Esta ligação está incompleta. Pede que a enviem novamente.",
   "about": "Sobre a aplicação",
-  "policy": "Política de privacidade (CS)",
+  "policy": "Política de privacidade (EN)",
+  "policyPath": "en/",
   "language": "Idioma"
  },
  "pl": {
@@ -85,7 +92,8 @@ window.shareTexts = {
   "note": "Nic się nie dzieje? Na tym urządzeniu nie ma aplikacji. Zainstaluj ją i ponownie dotknij linku.",
   "broken": "Ten link jest niekompletny. Poproś o ponowne przesłanie.",
   "about": "O aplikacji",
-  "policy": "Polityka prywatności (CS)",
+  "policy": "Polityka prywatności (EN)",
+  "policyPath": "en/",
   "language": "Język"
  },
  "sk": {
@@ -96,7 +104,8 @@ window.shareTexts = {
   "note": "Nič sa nedeje? V tomto zariadení nie je aplikácia nainštalovaná. Nainštaluj ju a ťukni na odkaz znova.",
   "broken": "Odkaz nie je celý. Nechaj si ho poslať znova.",
   "about": "O aplikácii",
-  "policy": "Zásady ochrany súkromia (CS)",
+  "policy": "Zásady ochrany súkromia (EN)",
+  "policyPath": "en/",
   "language": "Jazyk"
  },
  "nl": {
@@ -107,7 +116,8 @@ window.shareTexts = {
   "note": "Gebeurt er niets? De app is niet op dit apparaat geïnstalleerd. Installeer hem en tik opnieuw op de link.",
   "broken": "Deze link is onvolledig. Vraag of iemand hem opnieuw stuurt.",
   "about": "Over de app",
-  "policy": "Privacybeleid (CS)",
+  "policy": "Privacybeleid (EN)",
+  "policyPath": "en/",
   "language": "Taal"
  },
  "ru": {
@@ -118,7 +128,8 @@ window.shareTexts = {
   "note": "Ничего не происходит? Приложение не установлено на этом устройстве. Установите его и нажмите на ссылку ещё раз.",
   "broken": "Ссылка неполная. Попросите отправить её ещё раз.",
   "about": "О приложении",
-  "policy": "Политика конфиденциальности (CS)",
+  "policy": "Политика конфиденциальности (EN)",
+  "policyPath": "en/",
   "language": "Язык"
  },
  "tr": {
@@ -129,7 +140,8 @@ window.shareTexts = {
   "note": "Hiçbir şey olmuyor mu? Uygulama bu cihazda yüklü değil. Yükle ve bağlantıya tekrar dokun.",
   "broken": "Bu bağlantı eksik. Yeniden gönderilmesini iste.",
   "about": "Uygulama hakkında",
-  "policy": "Gizlilik politikası (CS)",
+  "policy": "Gizlilik politikası (EN)",
+  "policyPath": "en/",
   "language": "Dil"
  },
  "ja": {
@@ -140,7 +152,8 @@ window.shareTexts = {
   "note": "何も起こりませんか？この端末にはアプリがインストールされていません。インストールしてから、もう一度リンクをタップしてください。",
   "broken": "このリンクは不完全です。もう一度送ってもらってください。",
   "about": "アプリについて",
-  "policy": "プライバシーポリシー (CS)",
+  "policy": "プライバシーポリシー (EN)",
+  "policyPath": "en/",
   "language": "言語"
  },
  "zh": {
@@ -151,7 +164,8 @@ window.shareTexts = {
   "note": "没有反应？此设备尚未安装该应用。请安装后再次点按链接。",
   "broken": "此链接不完整。请让对方重新发送。",
   "about": "关于应用",
-  "policy": "隐私政策 (CS)",
+  "policy": "隐私政策 (EN)",
+  "policyPath": "en/",
   "language": "语言"
  },
  "ko": {
@@ -162,7 +176,8 @@ window.shareTexts = {
   "note": "아무 일도 일어나지 않나요? 이 기기에 앱이 설치되어 있지 않습니다. 설치한 다음 링크를 다시 누르세요.",
   "broken": "링크가 완전하지 않습니다. 다시 보내 달라고 요청하세요.",
   "about": "앱 소개",
-  "policy": "개인정보 처리방침 (CS)",
+  "policy": "개인정보 처리방침 (EN)",
+  "policyPath": "en/",
   "language": "언어"
  }
 };

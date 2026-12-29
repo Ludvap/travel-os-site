@@ -6,7 +6,7 @@ Samostatný projekt – neobsahuje kód aplikace ani submodul.
 
 ## Struktura
 - `index.html` – landing page
-- `privacy/index.html` – zásady ochrany soukromí (správce Ludvík Peikert)
+- `privacy/index.html` – zásady ochrany soukromí (správce Ludvík Peikert), česky; `privacy/en/` a `delete-account/en/` jsou anglické překlady. **Změna českého textu patří ve stejném commitu i do angličtiny**, včetně data úpravy. Ostatní jazyky odkazují na angličtinu
 - `index.html`, `share/`, `report/` – jediné stránky se skriptem; skript je v `assets/` (`home.js`, `lang.js`, `share.js`, `report.js`), protože CSP v `<meta>` inline skripty nepovoluje
 - `index.html` a `cs/`, `en/`, … `ko/` – úvodní stránka v 15 jazycích aplikace. **Generují se**, needituj je ručně: texty jsou v `tools/texts.mjs`, šablona v `tools/build.mjs`, příkaz `node tools/build.mjs ../TravelOS/app` (mapa a názvy zemí z dat aplikace, popisky z jejích ARB souborů). Adresa bez jazyka přesměruje podle prohlížeče (`assets/lang.js`), nic si nepamatuje
 - `assets/share-texts.js` – texty pozvánky, taky generované

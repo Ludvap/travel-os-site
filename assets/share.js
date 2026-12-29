@@ -19,6 +19,7 @@
     get("about").textContent = t.about;
     get("about").href = "../" + lang + "/";
     get("policy").textContent = t.policy;
+    get("policy").href = "../privacy/" + t.policyPath;
     menu.querySelector("summary").textContent = t.name;
     menu.querySelector("summary").setAttribute("aria-label", t.language + ": " + t.name);
     list.querySelectorAll("button").forEach(function (b) {
