@@ -27,3 +27,6 @@ Workflow nepoužíváme: deploy z větve je nejjednodušší a nic navíc nevyž
 - doplnit odkazy na Google Play / App Store,
 - případně nechat právně ověřit základ pro e-mail pozvaného a mezinárodní předávání (viz docs/DECISIONS.md v repu aplikace),
 - případně vlastní doména (soubor `CNAME`).
+
+## Po změně CSS nebo skriptu
+Zvyš číslo v `?v=2` u odkazů na `style.css` a skripty ve všech stránkách. GitHub Pages je nechává v mezipaměti deset minut a nová stránka se starým stylem vypadá rozbitě.
