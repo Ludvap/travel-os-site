@@ -3,7 +3,7 @@
 // (statuses, buttons, numbers' labels) come from the app's ARB files instead.
 export const keys = `title desc navFeatures navPrivacy navContact h1 lead soon legend clear find add start removed missing empty mapAlt
 planH planP d1t d1 d2t d2 d3t d3 phone1 phone2 cardH cardP1 cardP2 moreH s1h s1p s2h s2p s3h s3p memo trip
-privH f1t f1 f2t f2 f3t f3 endH endP askH askP report policy deletion source shT shL shO shN shX shW shP about language`.split(/\s+/);
+privH f1t f1 f2t f2 f3t f3 endH endP askH askP report policy deletion source shT shL shO shN shX shW shP shQ shI about language`.split(/\s+/);
 
 const raw = {
 cs: `plánování cest a cestovatelské vzpomínky
@@ -67,6 +67,8 @@ Nic se neděje? V tomhle zařízení není aplikace nainstalovaná. Nainstaluj j
 Odkaz není celý. Nech si ho poslat znovu.
 Otevřít v prohlížeči
 Máš Globefolio na ploše telefonu jako webovou aplikaci? Zkopíruj odkaz a vlož ho v ní: {trips}, ikona odkazu nahoře.
+Připoj se jen jednou, tam, kde budeš Globefolio používat. Prohlížeč, okno otevřené uvnitř chatu a aplikace na ploše mají na iPhonu každý svoje data, takže bys v cestě byl(a) dvakrát.
+Dát Globefolio na plochu
 O aplikaci
 Jazyk`,
 en: `trip planning and travel memories
@@ -130,6 +132,8 @@ Nothing happens? The app is not installed on this device. Install it and tap thi
 This link is incomplete. Ask for it to be sent again.
 Open in the browser
 Is Globefolio on your home screen as a web app? Copy the link and paste it there: {trips}, the link icon at the top.
+Join only once, in the place where you will use Globefolio. On iPhone, the browser, a window opened inside a chat and the app on the home screen each keep their own data, so you would be on the trip twice.
+Put Globefolio on the home screen
 About the app
 Language`,
 de: `Reiseplanung und Reiseerinnerungen
@@ -193,6 +197,8 @@ Es passiert nichts? Die App ist auf diesem Gerät nicht installiert. Installiere
 Dieser Link ist unvollständig. Lass ihn dir noch einmal schicken.
 Im Browser öffnen
 Hast du Globefolio als Web-App auf dem Startbildschirm? Kopiere den Link und füge ihn dort ein: {trips}, Link-Symbol oben.
+Tritt nur einmal bei, und zwar dort, wo du Globefolio nutzen wirst. Auf dem iPhone haben der Browser, ein im Chat geöffnetes Fenster und die App auf dem Startbildschirm jeweils eigene Daten, du wärst also doppelt dabei.
+Globefolio auf den Startbildschirm legen
 Über die App
 Sprache`,
 es: `planificación de viajes y recuerdos
@@ -256,6 +262,8 @@ Abrir en Globefolio
 Este enlace está incompleto. Pide que te lo envíen de nuevo.
 Abrir en el navegador
 ¿Tienes Globefolio en la pantalla de inicio como aplicación web? Copia el enlace y pégalo allí: {trips}, icono de enlace arriba.
+Únete solo una vez, donde vayas a usar Globefolio. En el iPhone, el navegador, una ventana abierta dentro de un chat y la aplicación de la pantalla de inicio guardan datos distintos, así que aparecerías dos veces en el viaje.
+Poner Globefolio en la pantalla de inicio
 Sobre la aplicación
 Idioma`,
 fr: `planification de voyages et souvenirs
@@ -319,6 +327,8 @@ Rien ne se passe ? L’application n’est pas installée sur cet appareil. Inst
 Ce lien est incomplet. Demandez qu’on vous le renvoie.
 Ouvrir dans le navigateur
 Globefolio est sur votre écran d’accueil en tant qu’application web ? Copiez le lien et collez-le dedans : {trips}, icône de lien en haut.
+Rejoignez le voyage une seule fois, là où vous utiliserez Globefolio. Sur iPhone, le navigateur, une fenêtre ouverte dans une messagerie et l’application de l’écran d’accueil ont chacun leurs données : vous y seriez deux fois.
+Mettre Globefolio sur l’écran d’accueil
 À propos de l’application
 Langue`,
 it: `pianificazione di viaggi e ricordi
@@ -382,6 +392,8 @@ Non succede nulla? L’app non è installata su questo dispositivo. Installala e
 Questo link è incompleto. Chiedi di inviartelo di nuovo.
 Apri nel browser
 Hai Globefolio nella schermata Home come app web? Copia il link e incollalo lì: {trips}, icona del link in alto.
+Unisciti una volta sola, dove userai Globefolio. Su iPhone il browser, una finestra aperta dentro una chat e l’app nella schermata Home hanno ciascuno i propri dati, quindi saresti nel viaggio due volte.
+Metti Globefolio nella schermata Home
 Informazioni sull’app
 Lingua`,
 pt: `planeamento de viagens e memórias
@@ -445,6 +457,8 @@ Não acontece nada? A aplicação não está instalada neste dispositivo. Instal
 Esta ligação está incompleta. Pede que a enviem novamente.
 Abrir no navegador
 Tens o Globefolio no ecrã principal como aplicação web? Copia a ligação e cola-a lá: {trips}, ícone de ligação no topo.
+Junta-te só uma vez, onde vais usar o Globefolio. No iPhone, o navegador, uma janela aberta dentro de um chat e a aplicação no ecrã principal têm cada um os seus dados, por isso ficarias duas vezes na viagem.
+Pôr o Globefolio no ecrã principal
 Sobre a aplicação
 Idioma`,
 pl: `planowanie podróży i wspomnienia
@@ -508,6 +522,8 @@ Nic się nie dzieje? Na tym urządzeniu nie ma aplikacji. Zainstaluj ją i ponow
 Ten link jest niekompletny. Poproś o ponowne przesłanie.
 Otwórz w przeglądarce
 Masz Globefolio na ekranie głównym jako aplikację internetową? Skopiuj link i wklej go w niej: {trips}, ikona linku u góry.
+Dołącz tylko raz, tam, gdzie będziesz używać Globefolio. Na iPhonie przeglądarka, okno otwarte w czacie i aplikacja na ekranie głównym mają osobne dane, więc byłbyś (byłabyś) w podróży dwa razy.
+Dodaj Globefolio do ekranu głównego
 O aplikacji
 Język`,
 sk: `plánovanie ciest a cestovateľské spomienky
@@ -571,6 +587,8 @@ Nič sa nedeje? V tomto zariadení nie je aplikácia nainštalovaná. Nainštalu
 Odkaz nie je celý. Nechaj si ho poslať znova.
 Otvoriť v prehliadači
 Máš Globefolio na ploche telefónu ako webovú aplikáciu? Skopíruj odkaz a vlož ho v nej: {trips}, ikona odkazu hore.
+Pripoj sa iba raz, tam, kde budeš Globefolio používať. Prehliadač, okno otvorené v chate a aplikácia na ploche majú na iPhone každý svoje údaje, takže by si bol(a) v ceste dvakrát.
+Dať Globefolio na plochu
 O aplikácii
 Jazyk`,
 nl: `reizen plannen en herinneringen bewaren
@@ -634,6 +652,8 @@ Gebeurt er niets? De app is niet op dit apparaat geïnstalleerd. Installeer hem 
 Deze link is onvolledig. Vraag of iemand hem opnieuw stuurt.
 Openen in de browser
 Staat Globefolio als webapp op je beginscherm? Kopieer de link en plak hem daar: {trips}, het linkpictogram bovenaan.
+Doe maar één keer mee, op de plek waar je Globefolio gaat gebruiken. Op de iPhone hebben de browser, een venster in een chat-app en de app op het beginscherm elk eigen gegevens, dus je zou dubbel op de reis staan.
+Globefolio op het beginscherm zetten
 Over de app
 Taal`,
 ru: `планирование поездок и воспоминания
@@ -697,6 +717,8 @@ Globefolio скоро выйдет
 Ссылка неполная. Попросите отправить её ещё раз.
 Открыть в браузере
 Globefolio добавлено на экран «Домой» как веб-приложение? Скопируйте ссылку и вставьте её там: {trips}, значок ссылки вверху.
+Присоединяйтесь один раз — там, где будете пользоваться Globefolio. На iPhone у браузера, у окна внутри чата и у приложения на экране «Домой» свои отдельные данные, поэтому вы окажетесь в поездке дважды.
+Добавить Globefolio на экран «Домой»
 О приложении
 Язык`,
 tr: `seyahat planlama ve anılar
@@ -760,6 +782,8 @@ Hiçbir şey olmuyor mu? Uygulama bu cihazda yüklü değil. Yükle ve bağlant�
 Bu bağlantı eksik. Yeniden gönderilmesini iste.
 Tarayıcıda aç
 Globefolio ana ekranında web uygulaması olarak mı duruyor? Bağlantıyı kopyala ve oraya yapıştır: {trips}, üstteki bağlantı simgesi.
+Yalnızca bir kez, Globefolio’yu kullanacağın yerde katıl. iPhone’da tarayıcının, sohbet içinde açılan pencerenin ve ana ekrandaki uygulamanın verileri ayrıdır; bu yüzden seyahatte iki kez görünürsün.
+Globefolio’yu ana ekrana ekle
 Uygulama hakkında
 Dil`,
 ja: `旅行計画と旅の思い出
@@ -823,6 +847,8 @@ Globefolioで開く
 このリンクは不完全です。もう一度送ってもらってください。
 ブラウザで開く
 Globefolioをウェブアプリとしてホーム画面に追加していますか？リンクをコピーして、アプリの「{trips}」上部にあるリンクアイコンから貼り付けてください。
+参加は一度だけ、Globefolioを使う場所で行ってください。iPhoneではブラウザ、チャット内で開いた画面、ホーム画面のアプリのデータが別々なので、旅行に二重に表示されてしまいます。
+Globefolioをホーム画面に追加
 アプリについて
 言語`,
 zh: `行程规划与旅行回忆
@@ -886,6 +912,8 @@ Globefolio 即将推出
 此链接不完整。请让对方重新发送。
 在浏览器中打开
 已将 Globefolio 作为网页应用添加到主屏幕？请复制链接，然后在应用的“{trips}”页面点按顶部的链接图标并粘贴。
+请只在您将使用 Globefolio 的地方加入一次。在 iPhone 上，浏览器、聊天应用内打开的窗口和主屏幕上的应用各自保存数据，否则您会在行程中出现两次。
+将 Globefolio 添加到主屏幕
 关于应用
 语言`,
 ko: `여행 계획과 여행의 추억
@@ -949,6 +977,8 @@ Globefolio에서 열기
 링크가 완전하지 않습니다. 다시 보내 달라고 요청하세요.
 브라우저에서 열기
 Globefolio를 웹 앱으로 홈 화면에 추가했나요? 링크를 복사한 다음 앱의 ‘{trips}’ 상단에 있는 링크 아이콘을 눌러 붙여넣으세요.
+Globefolio를 사용할 곳에서 한 번만 참여하세요. iPhone에서는 브라우저, 채팅 앱 안에서 열린 창, 홈 화면의 앱이 데이터를 따로 저장하므로 여행에 두 번 표시됩니다.
+Globefolio를 홈 화면에 추가
 앱 소개
 언어`,
 };

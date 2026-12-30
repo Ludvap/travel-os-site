@@ -16,9 +16,11 @@
   // Somebody opening an invitation came for the trip; the page before this one
   // already told them about the home screen.
   var invited = location.hash.indexOf('#/share') === 0;
+  // The invitation page sends people here for exactly this guide.
+  var asked = /[?&]install(&|=|$)/.test(location.search);
   var closed = false;
   try { closed = localStorage.getItem(KEY) === 'closed'; } catch (e) { /* storage is off */ }
-  if (!(ios || android) || installed || invited || closed) return;
+  if (!(ios || android) || installed || invited || (closed && !asked)) return;
 
   // title, why, why first (iOS only: elsewhere the tab and the app share their data), iOS 1, iOS 2, Android 1, Android 2, last step, install, stay, open in Safari first
   var TEXTS = {
@@ -85,6 +87,7 @@
 
   function close() {
     try { localStorage.setItem(KEY, 'closed'); } catch (e) { /* storage is off */ }
+    if (asked) history.replaceState(history.state, "", location.pathname + location.hash);
     guide.remove();
   }
   stay.addEventListener('click', close);

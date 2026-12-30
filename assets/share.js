@@ -6,6 +6,9 @@
   var valid = /^[0-9a-f]{64}$/.test(token);
   var want = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "cs"])
     .map(function (l) { return l.slice(0, 2).toLowerCase(); });
+  var ua = navigator.userAgent;
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var dev = /[?&]app=dev(&|$)/.test(location.search);
   var menu = get("lang"), list = menu.querySelector("ul");
 
   function show(lang) {
@@ -16,7 +19,9 @@
     get("lead").textContent = valid ? t.lead : t.broken;
     get("open").textContent = t.open;
     get("note").textContent = t.note;
-    get("web").textContent = t.web;
+    get("web").textContent = get("tab").textContent = t.web;
+    get("once").textContent = t.once;
+    get("install").textContent = t.install;
     get("paste").textContent = t.paste;
     get("copy").textContent = t.copy;
     get("copy").dataset.copied = t.copied;
@@ -42,12 +47,17 @@
   show(want.filter(function (l) { return texts[l]; })[0] || "en");
 
   if (!valid) return;
-  var scheme = /[?&]app=dev(&|$)/.test(location.search) ? "travelos-dev" : "travelos";
-  get("open").href = scheme + "://share/" + token;
-  get("web").href = "../app/#/share/" + token;
-  ["open", "web", "paste"].forEach(function (id) { get(id).hidden = false; });
-  if (!navigator.clipboard) return;
-  get("copy").hidden = false;
+  // The app from a shop exists only on Android so far, so only Android is
+  // offered it. On an iPhone the tab and the app on the home screen are two
+  // separate people to the trip: the copied link comes first there, and the
+  // tab last.
+  if (dev || /Android/.test(ua)) {
+    get("open").href = (dev ? "travelos-dev" : "travelos") + "://share/" + token;
+    get("open").hidden = get("note").hidden = false;
+  }
+  get("web").href = get("tab").href = "../app/#/share/" + token;
+  get(ios ? "iphone" : "web").hidden = false;
+  if (!navigator.clipboard) { get("copy").hidden = true; return; }
   get("copy").addEventListener("click", function () {
     navigator.clipboard.writeText(location.href).then(function () { get("copy").textContent = get("copy").dataset.copied; });
   });
