@@ -16,6 +16,10 @@
     get("lead").textContent = valid ? t.lead : t.broken;
     get("open").textContent = t.open;
     get("note").textContent = t.note;
+    get("web").textContent = t.web;
+    get("paste").textContent = t.paste;
+    get("copy").textContent = t.copy;
+    get("copy").dataset.copied = t.copied;
     get("about").textContent = t.about;
     get("about").href = "../" + lang + "/";
     get("policy").textContent = t.policy;
@@ -40,5 +44,11 @@
   if (!valid) return;
   var scheme = /[?&]app=dev(&|$)/.test(location.search) ? "travelos-dev" : "travelos";
   get("open").href = scheme + "://share/" + token;
-  get("open").hidden = false;
+  get("web").href = "../app/#/share/" + token;
+  ["open", "web", "paste"].forEach(function (id) { get(id).hidden = false; });
+  if (!navigator.clipboard) return;
+  get("copy").hidden = false;
+  get("copy").addEventListener("click", function () {
+    navigator.clipboard.writeText(location.href).then(function () { get("copy").textContent = get("copy").dataset.copied; });
+  });
 })();

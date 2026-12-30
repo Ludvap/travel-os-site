@@ -3,7 +3,7 @@
 // (statuses, buttons, numbers' labels) come from the app's ARB files instead.
 export const keys = `title desc navFeatures navPrivacy navContact h1 lead soon legend clear find add start removed missing empty mapAlt
 planH planP d1t d1 d2t d2 d3t d3 phone1 phone2 cardH cardP1 cardP2 moreH s1h s1p s2h s2p s3h s3p memo trip
-privH f1t f1 f2t f2 f3t f3 endH endP askH askP report policy deletion source shT shL shO shN shX about language`.split(/\s+/);
+privH f1t f1 f2t f2 f3t f3 endH endP askH askP report policy deletion source shT shL shO shN shX shW shP about language`.split(/\s+/);
 
 const raw = {
 cs: `plánování cest a cestovatelské vzpomínky
@@ -65,6 +65,8 @@ Otevři pozvánku v aplikaci Globefolio. Tam potvrdíš, že se chceš připojit
 Otevřít v Globefolio
 Nic se neděje? V tomhle zařízení není aplikace nainstalovaná. Nainstaluj ji a klepni na odkaz znovu.
 Odkaz není celý. Nech si ho poslat znovu.
+Otevřít v prohlížeči
+Máš Globefolio na ploše telefonu jako webovou aplikaci? Zkopíruj odkaz a vlož ho v ní: {trips}, ikona odkazu nahoře.
 O aplikaci
 Jazyk`,
 en: `trip planning and travel memories
@@ -126,6 +128,8 @@ Open the invitation in the Globefolio app. There you confirm that you want to jo
 Open in Globefolio
 Nothing happens? The app is not installed on this device. Install it and tap this link again.
 This link is incomplete. Ask for it to be sent again.
+Open in the browser
+Is Globefolio on your home screen as a web app? Copy the link and paste it there: {trips}, the link icon at the top.
 About the app
 Language`,
 de: `Reiseplanung und Reiseerinnerungen
@@ -187,6 +191,8 @@ Du wurdest zu einer Reise eingeladen
 In Globefolio öffnen
 Es passiert nichts? Die App ist auf diesem Gerät nicht installiert. Installiere sie und tippe erneut auf den Link.
 Dieser Link ist unvollständig. Lass ihn dir noch einmal schicken.
+Im Browser öffnen
+Hast du Globefolio als Web-App auf dem Startbildschirm? Kopiere den Link und füge ihn dort ein: {trips}, Link-Symbol oben.
 Über die App
 Sprache`,
 es: `planificación de viajes y recuerdos
@@ -248,6 +254,8 @@ Abre la invitación en la aplicación Globefolio. Allí confirmarás que quieres
 Abrir en Globefolio
 ¿No pasa nada? La aplicación no está instalada en este dispositivo. Instálala y vuelve a tocar el enlace.
 Este enlace está incompleto. Pide que te lo envíen de nuevo.
+Abrir en el navegador
+¿Tienes Globefolio en la pantalla de inicio como aplicación web? Copia el enlace y pégalo allí: {trips}, icono de enlace arriba.
 Sobre la aplicación
 Idioma`,
 fr: `planification de voyages et souvenirs
@@ -309,6 +317,8 @@ Ouvrez l’invitation dans l’application Globefolio. Vous y confirmerez votre 
 Ouvrir dans Globefolio
 Rien ne se passe ? L’application n’est pas installée sur cet appareil. Installez-la, puis touchez de nouveau le lien.
 Ce lien est incomplet. Demandez qu’on vous le renvoie.
+Ouvrir dans le navigateur
+Globefolio est sur votre écran d’accueil en tant qu’application web ? Copiez le lien et collez-le dedans : {trips}, icône de lien en haut.
 À propos de l’application
 Langue`,
 it: `pianificazione di viaggi e ricordi
@@ -370,6 +380,8 @@ Apri l’invito nell’app Globefolio. Lì confermi di voler partecipare e scegl
 Apri in Globefolio
 Non succede nulla? L’app non è installata su questo dispositivo. Installala e tocca di nuovo il link.
 Questo link è incompleto. Chiedi di inviartelo di nuovo.
+Apri nel browser
+Hai Globefolio nella schermata Home come app web? Copia il link e incollalo lì: {trips}, icona del link in alto.
 Informazioni sull’app
 Lingua`,
 pt: `planeamento de viagens e memórias
@@ -431,6 +443,8 @@ Abre o convite na aplicação Globefolio. Aí confirmas que queres participar e 
 Abrir no Globefolio
 Não acontece nada? A aplicação não está instalada neste dispositivo. Instala-a e toca novamente na ligação.
 Esta ligação está incompleta. Pede que a enviem novamente.
+Abrir no navegador
+Tens o Globefolio no ecrã principal como aplicação web? Copia a ligação e cola-a lá: {trips}, ícone de ligação no topo.
 Sobre a aplicação
 Idioma`,
 pl: `planowanie podróży i wspomnienia
@@ -492,6 +506,8 @@ Otwórz zaproszenie w aplikacji Globefolio. Tam potwierdzisz, że chcesz dołąc
 Otwórz w Globefolio
 Nic się nie dzieje? Na tym urządzeniu nie ma aplikacji. Zainstaluj ją i ponownie dotknij linku.
 Ten link jest niekompletny. Poproś o ponowne przesłanie.
+Otwórz w przeglądarce
+Masz Globefolio na ekranie głównym jako aplikację internetową? Skopiuj link i wklej go w niej: {trips}, ikona linku u góry.
 O aplikacji
 Język`,
 sk: `plánovanie ciest a cestovateľské spomienky
@@ -553,6 +569,8 @@ Otvor pozvánku v aplikácii Globefolio. Tam potvrdíš, že sa chceš pripojiť
 Otvoriť v Globefolio
 Nič sa nedeje? V tomto zariadení nie je aplikácia nainštalovaná. Nainštaluj ju a ťukni na odkaz znova.
 Odkaz nie je celý. Nechaj si ho poslať znova.
+Otvoriť v prehliadači
+Máš Globefolio na ploche telefónu ako webovú aplikáciu? Skopíruj odkaz a vlož ho v nej: {trips}, ikona odkazu hore.
 O aplikácii
 Jazyk`,
 nl: `reizen plannen en herinneringen bewaren
@@ -614,6 +632,8 @@ Open de uitnodiging in de Globefolio-app. Daar bevestig je dat je wilt meedoen e
 Openen in Globefolio
 Gebeurt er niets? De app is niet op dit apparaat geïnstalleerd. Installeer hem en tik opnieuw op de link.
 Deze link is onvolledig. Vraag of iemand hem opnieuw stuurt.
+Openen in de browser
+Staat Globefolio als webapp op je beginscherm? Kopieer de link en plak hem daar: {trips}, het linkpictogram bovenaan.
 Over de app
 Taal`,
 ru: `планирование поездок и воспоминания
@@ -675,6 +695,8 @@ Globefolio скоро выйдет
 Открыть в Globefolio
 Ничего не происходит? Приложение не установлено на этом устройстве. Установите его и нажмите на ссылку ещё раз.
 Ссылка неполная. Попросите отправить её ещё раз.
+Открыть в браузере
+Globefolio добавлено на экран «Домой» как веб-приложение? Скопируйте ссылку и вставьте её там: {trips}, значок ссылки вверху.
 О приложении
 Язык`,
 tr: `seyahat planlama ve anılar
@@ -736,6 +758,8 @@ Daveti Globefolio uygulamasında aç. Orada katılmak istediğini onaylayıp bir
 Globefolio’da aç
 Hiçbir şey olmuyor mu? Uygulama bu cihazda yüklü değil. Yükle ve bağlantıya tekrar dokun.
 Bu bağlantı eksik. Yeniden gönderilmesini iste.
+Tarayıcıda aç
+Globefolio ana ekranında web uygulaması olarak mı duruyor? Bağlantıyı kopyala ve oraya yapıştır: {trips}, üstteki bağlantı simgesi.
 Uygulama hakkında
 Dil`,
 ja: `旅行計画と旅の思い出
@@ -797,6 +821,8 @@ Globefolioアプリで招待を開いてください。参加を確認し、ニ�
 Globefolioで開く
 何も起こりませんか？この端末にはアプリがインストールされていません。インストールしてから、もう一度リンクをタップしてください。
 このリンクは不完全です。もう一度送ってもらってください。
+ブラウザで開く
+Globefolioをウェブアプリとしてホーム画面に追加していますか？リンクをコピーして、アプリの「{trips}」上部にあるリンクアイコンから貼り付けてください。
 アプリについて
 言語`,
 zh: `行程规划与旅行回忆
@@ -858,6 +884,8 @@ Globefolio 即将推出
 在 Globefolio 中打开
 没有反应？此设备尚未安装该应用。请安装后再次点按链接。
 此链接不完整。请让对方重新发送。
+在浏览器中打开
+已将 Globefolio 作为网页应用添加到主屏幕？请复制链接，然后在应用的“{trips}”页面点按顶部的链接图标并粘贴。
 关于应用
 语言`,
 ko: `여행 계획과 여행의 추억
@@ -919,6 +947,8 @@ Globefolio 앱에서 초대를 여세요. 앱에서 참여를 확인하고 닉�
 Globefolio에서 열기
 아무 일도 일어나지 않나요? 이 기기에 앱이 설치되어 있지 않습니다. 설치한 다음 링크를 다시 누르세요.
 링크가 완전하지 않습니다. 다시 보내 달라고 요청하세요.
+브라우저에서 열기
+Globefolio를 웹 앱으로 홈 화면에 추가했나요? 링크를 복사한 다음 앱의 ‘{trips}’ 상단에 있는 링크 아이콘을 눌러 붙여넣으세요.
 앱 소개
 언어`,
 };
