@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "routes": [
+    {
+      "id": "hirtshals_kristiansand",
+      "fromPlaceId": "wd:Q846052",
+      "toPlaceId": "wd:Q2415",
+      "approxDurationMinutes": 195,
+      "note": "Color Line / Fjord Line car ferry, Hirtshals (DK) ↔ Kristiansand (NO)"
+    },
+    {
+      "id": "hirtshals_larvik",
+      "fromPlaceId": "wd:Q846052",
+      "toPlaceId": "wd:Q156125",
+      "approxDurationMinutes": 230,
+      "note": "Color Line car ferry, Hirtshals (DK) ↔ Larvik (NO)"
+    },
+    {
+      "id": "frederikshavn_goteborg",
+      "fromPlaceId": "wd:Q27452",
+      "toPlaceId": "wd:Q25287",
+      "approxDurationMinutes": 195,
+      "note": "Stena Line car ferry, Frederikshavn (DK) ↔ Göteborg (SE)"
+    },
+    {
+      "id": "helsingor_helsingborg",
+      "fromPlaceId": "wd:Q26881",
+      "toPlaceId": "wd:Q25411",
+      "approxDurationMinutes": 20,
+      "note": "ForSea / ØresundsLinjen car ferry, Helsingør (DK) ↔ Helsingborg (SE)"
+    },
+    {
+      "id": "rostock_gedser",
+      "fromPlaceId": "wd:Q2861",
+      "toPlaceId": "wd:Q634481",
+      "approxDurationMinutes": 105,
+      "note": "Scandlines car ferry, Rostock (DE) ↔ Gedser (DK)"
+    },
+    {
+      "id": "trelleborg_rostock",
+      "fromPlaceId": "wd:Q26943",
+      "toPlaceId": "wd:Q2861",
+      "approxDurationMinutes": 390,
+      "note": "TT-Line car ferry, Trelleborg (SE) ↔ Rostock (DE)"
+    },
+    {
+      "id": "trelleborg_travemunde",
+      "fromPlaceId": "wd:Q26943",
+      "toPlaceId": "wd:Q321792",
+      "approxDurationMinutes": 420,
+      "note": "TT-Line car ferry, Trelleborg (SE) ↔ Travemünde (DE)"
+    },
+    {
+      "id": "trelleborg_swinoujscie",
+      "fromPlaceId": "wd:Q26943",
+      "toPlaceId": "wd:Q41599",
+      "approxDurationMinutes": 405,
+      "note": "Unity Line (POLSCA Baltic Ferries) car ferry, Trelleborg (SE) ↔ Świnoujście (PL)"
+    },
+    {
+      "id": "karlshamn_klaipeda",
+      "fromPlaceId": "wd:Q54769",
+      "toPlaceId": "wd:Q776965",
+      "approxDurationMinutes": 870,
+      "note": "DFDS car ferry, Karlshamn (SE) ↔ Klaipėda (LT)"
+    },
+    {
+      "id": "trelleborg_klaipeda",
+      "fromPlaceId": "wd:Q26943",
+      "toPlaceId": "wd:Q776965",
+      "approxDurationMinutes": 1110,
+      "note": "TT-Line / DFDS Lisco car ferry, Trelleborg (SE) ↔ Klaipėda (LT)"
+    },
+    {
+      "id": "kiel_klaipeda",
+      "fromPlaceId": "wd:Q1707",
+      "toPlaceId": "wd:Q776965",
+      "approxDurationMinutes": 1230,
+      "note": "DFDS car ferry, Kiel (DE) ↔ Klaipėda (LT)"
+    },
+    {
+      "id": "ystad_swinoujscie",
+      "fromPlaceId": "wd:Q28287",
+      "toPlaceId": "wd:Q41599",
+      "approxDurationMinutes": 450,
+      "note": "Polferries car ferry, Ystad (SE) ↔ Świnoujście (PL)"
+    },
+    {
+      "id": "ystad_ronne",
+      "fromPlaceId": "wd:Q28287",
+      "toPlaceId": "wd:Q690062",
+      "approxDurationMinutes": 150,
+      "note": "Bornholmslinjen car ferry, Ystad (SE) ↔ Rønne, Bornholm (DK)"
+    },
+    {
+      "id": "calais_dover",
+      "fromPlaceId": "wd:Q6454",
+      "toPlaceId": "wd:Q179224",
+      "approxDurationMinutes": 90,
+      "note": "P&O Ferries / DFDS car ferry, Calais (FR) ↔ Dover (GB)"
+    },
+    {
+      "id": "dunkirk_dover",
+      "fromPlaceId": "wd:Q45797",
+      "toPlaceId": "wd:Q179224",
+      "approxDurationMinutes": 120,
+      "note": "DFDS car ferry (vehicles only), Dunkirk (FR) ↔ Dover (GB)"
+    },
+    {
+      "id": "newhaven_dieppe",
+      "fromPlaceId": "wd:Q573788",
+      "toPlaceId": "wd:Q183557",
+      "approxDurationMinutes": 240,
+      "note": "DFDS car ferry, Newhaven (GB) ↔ Dieppe (FR)"
+    },
+    {
+      "id": "dublin_holyhead",
+      "fromPlaceId": "wd:Q1761",
+      "toPlaceId": "wd:Q257446",
+      "approxDurationMinutes": 195,
+      "note": "Stena Line / Irish Ferries car ferry, Dublin (IE) ↔ Holyhead (GB)"
+    },
+    {
+      "id": "rosslare_pembroke",
+      "fromPlaceId": "wd:Q581968",
+      "toPlaceId": "wd:Q1762242",
+      "approxDurationMinutes": 240,
+      "note": "Irish Ferries car ferry, Rosslare (IE) ↔ Pembroke (GB)"
+    },
+    {
+      "id": "cherbourg_portsmouth",
+      "fromPlaceId": "wd:Q21008210",
+      "toPlaceId": "wd:Q72259",
+      "approxDurationMinutes": 300,
+      "note": "Brittany Ferries car ferry, Cherbourg (FR) ↔ Portsmouth (GB)"
+    },
+    {
+      "id": "roscoff_plymouth",
+      "fromPlaceId": "wd:Q245297",
+      "toPlaceId": "wd:Q43382",
+      "approxDurationMinutes": 360,
+      "note": "Brittany Ferries car ferry, Roscoff (FR) ↔ Plymouth (GB)"
+    },
+    {
+      "id": "santander_plymouth",
+      "fromPlaceId": "wd:Q12233",
+      "toPlaceId": "wd:Q43382",
+      "approxDurationMinutes": 1305,
+      "note": "Brittany Ferries car ferry, Santander (ES) ↔ Plymouth (GB)"
+    },
+    {
+      "id": "santander_portsmouth",
+      "fromPlaceId": "wd:Q12233",
+      "toPlaceId": "wd:Q72259",
+      "approxDurationMinutes": 1980,
+      "note": "Brittany Ferries car ferry, Santander (ES) ↔ Portsmouth (GB)"
+    },
+    {
+      "id": "genoa_barcelona",
+      "fromPlaceId": "wd:Q1449",
+      "toPlaceId": "wd:Q1492",
+      "approxDurationMinutes": 1260,
+      "note": "GNV (Grandi Navi Veloci) car ferry, Genoa (IT) ↔ Barcelona (ES)"
+    },
+    {
+      "id": "ancona_split",
+      "fromPlaceId": "wd:Q3415",
+      "toPlaceId": "wd:Q1663",
+      "approxDurationMinutes": 660,
+      "note": "Jadrolinija / SNAV car ferry, Ancona (IT) ↔ Split (HR)"
+    },
+    {
+      "id": "bari_durres",
+      "fromPlaceId": "wd:Q3519",
+      "toPlaceId": "wd:Q83285",
+      "approxDurationMinutes": 600,
+      "note": "Adria Ferries / GNV / Ventouris Ferries car ferry, Bari (IT) ↔ Durrës (AL)"
+    },
+    {
+      "id": "igoumenitsa_ancona",
+      "fromPlaceId": "wd:Q213874",
+      "toPlaceId": "wd:Q3415",
+      "approxDurationMinutes": 1140,
+      "note": "Superfast Ferries (ANEK Superfast) car ferry, Igoumenitsa (GR) ↔ Ancona (IT)"
+    },
+    {
+      "id": "patras_ancona",
+      "fromPlaceId": "wd:Q133123",
+      "toPlaceId": "wd:Q3415",
+      "approxDurationMinutes": 1260,
+      "note": "ANEK Superfast car ferry, Patras (GR) ↔ Ancona (IT)"
+    }
+  ]
+}

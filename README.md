@@ -13,6 +13,8 @@ Samostatný projekt – neobsahuje kód aplikace ani submodul.
 - `assets/img/` – výřezy ze snímků aplikace (`store_assets_draft/android` v repu aplikace)
 - `assets/` – CSS, ikona aplikace, písmo Nunito Sans (SIL OFL, viz `assets/OFL.txt`)
 
+- `app/` – webová verze aplikace (zkušební). **Hotové sestavení, needituj ručně**; vzniká v repu aplikace podle `docs/WEB_BUILD.md`, celá složka se nahrazuje najednou
+
 ## Lokálně
 ```bash
 python -m http.server 8000   # nebo: npx serve .
