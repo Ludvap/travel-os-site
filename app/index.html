@@ -46,6 +46,15 @@
     #install button.main { background: #8FD0EE; color: #0E2633; box-shadow: none; }
     #install button[hidden] { display: none; }
     #install ol + button { margin-top: auto; }
+    /* The bar of update.js, above the app's bottom navigation. */
+    #update { position: fixed; z-index: 2147483646; left: 12px; right: 12px; bottom: calc(96px + env(safe-area-inset-bottom));
+      box-sizing: border-box; max-width: 30rem; margin: 0 auto; padding: 8px 6px 8px 18px; display: flex; align-items: center; gap: 8px;
+      border-radius: 18px; background: #1E2430; color: #F2F5F8; box-shadow: 0 6px 24px rgba(0,0,0,.35), inset 0 0 0 1px #3A4656;
+      font: 16px/1.3 -apple-system, system-ui, Roboto, sans-serif; -webkit-text-size-adjust: 100%; }
+    #update span { flex: 1; }
+    #update button { min-height: 44px; padding: 0 16px; border: 0; border-radius: 22px; font: inherit; font-weight: 600; background: #8FD0EE; color: #0E2633; }
+    #update button:disabled { opacity: .6; }
+    #update button.later { min-width: 44px; padding: 0; background: none; color: #C3CDD8; font-size: 24px; font-weight: 400; }
   </style>
 </head>
 <body>
@@ -58,11 +67,9 @@
     // The whole world of the traveller lives in this browser's storage: ask
     // for it not to be cleared when the phone runs short of space.
     if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
-    // Offline: sw.js is completed by tool/finish_web_build.dart.
-    if ('serviceWorker' in navigator) {
-      addEventListener('load', function () { navigator.serviceWorker.register('sw.js'); });
-    }
   </script>
+  <!-- Offline and updates: registers sw.js. -->
+  <script src="update.js"></script>
   <script src="browser_back.js"></script>
   <script src="install.js"></script>
   <script src="flutter_bootstrap.js" async></script>
